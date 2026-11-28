@@ -218,10 +218,10 @@
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-white/10 text-xs font-mono text-slate-400">
-          <div><span class="text-purple-400">Inbound RPS:</span> 12,450 req/s</div>
-          <div><span class="text-cyan-400">Cluster Pods:</span> 32 Active</div>
-          <div><span class="text-emerald-400">Uptime Metric:</span> 99.99%</div>
-          <div><span class="text-blue-400">Failover Time:</span> &lt; 250ms</div>
+          <div><span class="text-purple-400">Inbound RPS:</span> <span class="stat-counter font-bold text-white" data-target="12450" data-decimals="0" data-suffix=" req/s">12450 req/s</span></div>
+          <div><span class="text-cyan-400">Cluster Pods:</span> <span class="stat-counter font-bold text-white" data-target="32" data-decimals="0" data-suffix=" Active">32 Active</span></div>
+          <div><span class="text-emerald-400">Uptime Metric:</span> <span class="stat-counter font-bold text-emerald-400" data-target="99.99" data-decimals="2" data-suffix="%">99.99%</span></div>
+          <div><span class="text-blue-400">Failover Time:</span> <span class="stat-counter font-bold text-cyan-400" data-target="250" data-decimals="0" data-prefix="< " data-suffix="ms">< 250ms</span></div>
         </div>
       </div>
     </section>

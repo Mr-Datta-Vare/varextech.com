@@ -247,6 +247,28 @@
         <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
           From full-stack web platforms and native Android mobile apps to containerized cloud architectures and intelligent RPA workflows, discover our core capabilities below.
         </p>
+
+        <!-- Quick Jump Navigation Pills -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 pt-4">
+          <a href="#practice-web" class="telemetry-pill hover:border-cyan-400 hover:text-white transition-colors">
+            <i data-lucide="globe" class="w-3.5 h-3.5 text-cyan-400"></i> Web Dev
+          </a>
+          <a href="#practice-android" class="telemetry-pill hover:border-emerald-400 hover:text-white transition-colors">
+            <i data-lucide="smartphone" class="w-3.5 h-3.5 text-emerald-400"></i> Android Apps
+          </a>
+          <a href="#practice-cloud" class="telemetry-pill hover:border-purple-400 hover:text-white transition-colors">
+            <i data-lucide="cloud" class="w-3.5 h-3.5 text-purple-400"></i> Cloud &amp; DevOps
+          </a>
+          <a href="#practice-rpa" class="telemetry-pill hover:border-amber-400 hover:text-white transition-colors">
+            <i data-lucide="bot" class="w-3.5 h-3.5 text-amber-400"></i> RPA Automation
+          </a>
+          <a href="#practice-qa" class="telemetry-pill hover:border-red-400 hover:text-white transition-colors">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-red-400"></i> QA &amp; Testing
+          </a>
+          <a href="#practice-custom" class="telemetry-pill hover:border-cyan-400 hover:text-white transition-colors">
+            <i data-lucide="cpu" class="w-3.5 h-3.5 text-cyan-400"></i> Custom Software
+          </a>
+        </div>
       </div>
     </section>
 
@@ -254,7 +276,7 @@
     <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-24">
       
       <!-- 01: Web Development -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
+      <div id="practice-web" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
         <div class="lg:col-span-6 space-y-6">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-xs font-mono text-[#00D4FF]">
             <span>PRACTICE 01</span>
@@ -299,7 +321,7 @@
       </div>
 
       <!-- 02: Android Development -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
+      <div id="practice-android" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
         <div class="lg:col-span-6 order-2 lg:order-1">
           <div class="tech-card p-6 border-emerald-500/20 shadow-xl space-y-4">
             <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
@@ -345,7 +367,7 @@
       </div>
 
       <!-- 03: Cloud Solutions -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
+      <div id="practice-cloud" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
         <div class="lg:col-span-6 space-y-6">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-400/30 text-xs font-mono text-purple-400">
             <span>PRACTICE 03</span>
@@ -391,7 +413,7 @@
       </div>
 
       <!-- 04: RPA & Automation -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
+      <div id="practice-rpa" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
         <div class="lg:col-span-6 order-2 lg:order-1">
           <div class="tech-card p-6 border-amber-500/20 shadow-xl space-y-4">
             <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
@@ -437,7 +459,7 @@
       </div>
 
       <!-- 05: QA & Software Testing -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
+      <div id="practice-qa" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
         <div class="lg:col-span-6 space-y-6">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-400/30 text-xs font-mono text-red-400">
             <span>PRACTICE 05</span>
@@ -481,7 +503,7 @@
       </div>
 
       <!-- 06: Custom Software Development -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-on-scroll">
+      <div id="practice-custom" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-on-scroll">
         <div class="lg:col-span-6 order-2 lg:order-1">
           <div class="tech-card p-6 border-cyan-500/20 shadow-xl space-y-4">
             <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
@@ -519,13 +541,65 @@
           </div>
           <div class="pt-2">
             <a href="custom-software.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-cyan-500/10 border border-cyan-400/40 text-xs font-mono uppercase text-[#00D4FF] hover:bg-cyan-500/20 transition-all">
-              <span>View Custom Software Page & Architecture</span>
+              <span>View Custom Software Page &amp; Architecture</span>
               <i data-lucide="arrow-right" class="w-4 h-4"></i>
             </a>
           </div>
         </div>
       </div>
 
+    </section>
+
+    <!-- ARCHITECTURAL STANDARDS & DELIVERY BENCHMARKS -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">Institutional Quality</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          How VareX Engineering Compares
+        </h2>
+        <p class="text-slate-400 text-base">
+          We operate as an extension of your elite technical team, adhering to strict enterprise standards.
+        </p>
+      </div>
+
+      <div class="tech-card overflow-x-auto p-6 sm:p-8 border-cyan-500/20 reveal-on-scroll">
+        <table class="w-full text-left text-sm border-collapse min-w-[600px]">
+          <thead>
+            <tr class="border-b border-white/10 text-xs font-mono uppercase text-slate-400">
+              <th class="py-4 px-4">Evaluation Dimension</th>
+              <th class="py-4 px-4 text-slate-500">Traditional Agency Model</th>
+              <th class="py-4 px-4 text-[#00D4FF] font-bold">VareX Tech Solutions</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5 font-mono text-xs">
+            <tr>
+              <td class="py-4 px-4 text-white font-sans font-semibold">Source Code Ownership</td>
+              <td class="py-4 px-4 text-slate-400">Restricted or proprietary lock-in</td>
+              <td class="py-4 px-4 text-emerald-400 font-bold flex items-center gap-2"><i data-lucide="check" class="w-4 h-4"></i> 100% Client-Owned Git Repo</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-4 text-white font-sans font-semibold">Infrastructure &amp; CI/CD</td>
+              <td class="py-4 px-4 text-slate-400">Manual FTP / Unstaged releases</td>
+              <td class="py-4 px-4 text-emerald-400 font-bold flex items-center gap-2"><i data-lucide="check" class="w-4 h-4"></i> Staged Zero-Downtime Pipelines</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-4 text-white font-sans font-semibold">Automated Test Coverage</td>
+              <td class="py-4 px-4 text-slate-400">Manual QA verification only</td>
+              <td class="py-4 px-4 text-emerald-400 font-bold flex items-center gap-2"><i data-lucide="check" class="w-4 h-4"></i> End-to-End Cypress + API Suites</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-4 text-white font-sans font-semibold">Security &amp; Vulnerability</td>
+              <td class="py-4 px-4 text-slate-400">Ad-hoc reactive patching</td>
+              <td class="py-4 px-4 text-emerald-400 font-bold flex items-center gap-2"><i data-lucide="check" class="w-4 h-4"></i> Continuous OWASP Compliance</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-4 text-white font-sans font-semibold">Engineering SLA</td>
+              <td class="py-4 px-4 text-slate-400">Unspecified best-effort</td>
+              <td class="py-4 px-4 text-emerald-400 font-bold flex items-center gap-2"><i data-lucide="check" class="w-4 h-4"></i> 99.98% High Availability Target</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <!-- CONSULTATION CTA -->

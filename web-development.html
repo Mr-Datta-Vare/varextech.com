@@ -257,17 +257,17 @@
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div class="p-4 rounded-xl bg-black/40 border border-white/5 space-y-1">
                 <div class="text-xs text-slate-400">Global Response Time</div>
-                <div class="font-heading text-2xl font-bold text-cyan-400">42ms</div>
+                <div class="font-heading text-2xl font-bold text-cyan-400"><span class="stat-counter" data-target="42" data-suffix="ms">42ms</span></div>
                 <div class="text-[10px] font-mono text-emerald-400">&uarr; Cloudflare Edge Cached</div>
               </div>
               <div class="p-4 rounded-xl bg-black/40 border border-white/5 space-y-1">
                 <div class="text-xs text-slate-400">Active WebSocket Streams</div>
-                <div class="font-heading text-2xl font-bold text-white">14,290</div>
+                <div class="font-heading text-2xl font-bold text-white"><span class="stat-counter" data-target="14290">14,290</span></div>
                 <div class="text-[10px] font-mono text-[#00D4FF]">&bull; Sub-10ms pub/sub</div>
               </div>
               <div class="p-4 rounded-xl bg-black/40 border border-white/5 space-y-1">
                 <div class="text-xs text-slate-400">SSR Hydration Latency</div>
-                <div class="font-heading text-2xl font-bold text-purple-400">0.18s</div>
+                <div class="font-heading text-2xl font-bold text-purple-400"><span class="stat-counter" data-target="0.18" data-decimals="2" data-suffix="s">0.18s</span></div>
                 <div class="text-[10px] font-mono text-purple-300">Next.js App Router</div>
               </div>
             </div>
@@ -280,6 +280,14 @@
               <span class="text-slate-500 text-[10px]">REGION: ASIA-SOUTH1 (PUNE)</span>
             </div>
           </div>
+        </div>
+
+        <!-- Telemetry Metrics Bar -->
+        <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 rounded-2xl bg-[#0D1424]/80 border border-cyan-500/20 text-xs font-mono text-slate-400 shadow-xl">
+          <div class="flex flex-col"><span class="text-cyan-400 text-[10px] uppercase tracking-wider">Largest Contentful Paint</span><span class="stat-counter font-heading text-lg font-bold text-white" data-target="0.8" data-decimals="1" data-prefix="< " data-suffix="s">< 0.8s</span></div>
+          <div class="flex flex-col"><span class="text-emerald-400 text-[10px] uppercase tracking-wider">Lighthouse Core Vitals</span><span class="stat-counter font-heading text-lg font-bold text-emerald-400" data-target="100" data-suffix="%">100%</span></div>
+          <div class="flex flex-col"><span class="text-purple-400 text-[10px] uppercase tracking-wider">Edge-TTL Cache</span><span class="stat-counter font-heading text-lg font-bold text-white" data-target="42" data-suffix="ms">42ms</span></div>
+          <div class="flex flex-col"><span class="text-blue-400 text-[10px] uppercase tracking-wider">Platform Availability</span><span class="stat-counter font-heading text-lg font-bold text-cyan-400" data-target="99.98" data-decimals="2" data-suffix="%">99.98%</span></div>
         </div>
 
       </div>

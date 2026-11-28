@@ -10,6 +10,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollAnimations();
   initLucideIcons();
   initSubpageHeroParticles();
+  initCardTilt();
+  initStatCounters();
 
   // Page-specific initializers (only fire if target elements exist)
   initThreeJSHero();
@@ -1051,4 +1053,98 @@ function initSubpageHeroParticles() {
       observer.observe(canvas);
     }
   });
+}
+
+/* ==========================================================================
+   16. CARD 3D TILT & MOUSE SPOTLIGHT (DigiTech Standard Interaction)
+   ========================================================================== */
+function initCardTilt() {
+  if (window.innerWidth < 768) return;
+  const cards = document.querySelectorAll('.tech-card');
+
+  cards.forEach(card => {
+    let bounds = null;
+
+    function handleMouseMove(e) {
+      if (!bounds) bounds = card.getBoundingClientRect();
+      const mouseX = e.clientX;
+      const mouseY = e.clientY;
+      const leftX = mouseX - bounds.x;
+      const topY = mouseY - bounds.y;
+      const center = {
+        x: leftX - bounds.width / 2,
+        y: topY - bounds.height / 2
+      };
+
+      card.style.setProperty('--mouse-x', `${leftX}px`);
+      card.style.setProperty('--mouse-y', `${topY}px`);
+
+      const maxTilt = 5;
+      const rotX = (center.y / (bounds.height / 2)) * -maxTilt;
+      const rotY = (center.x / (bounds.width / 2)) * maxTilt;
+
+      card.style.transform = `perspective(1000px) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg) translateY(-4px)`;
+    }
+
+    card.addEventListener('mouseenter', () => {
+      bounds = card.getBoundingClientRect();
+      card.style.transition = 'box-shadow 0.25s ease, background 0.25s ease';
+      card.addEventListener('mousemove', handleMouseMove);
+    });
+
+    card.addEventListener('mouseleave', () => {
+      card.removeEventListener('mousemove', handleMouseMove);
+      card.style.transition = 'transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, background 0.25s ease';
+      card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+      bounds = null;
+    });
+  });
+}
+
+/* ==========================================================================
+   17. KINETIC STAT NUMBER COUNTERS (Scroll-Triggered Countup)
+   ========================================================================== */
+function initStatCounters() {
+  const counters = document.querySelectorAll('.stat-counter[data-target]');
+  if (!counters.length) return;
+
+  const runCounter = (el) => {
+    const target = parseFloat(el.getAttribute('data-target'));
+    const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    const prefix = el.getAttribute('data-prefix') || '';
+    const suffix = el.getAttribute('data-suffix') || '';
+    const duration = 1800;
+    let startTime = null;
+
+    function step(timestamp) {
+      if (!startTime) startTime = timestamp;
+      const progress = Math.min((timestamp - startTime) / duration, 1);
+      const ease = 1 - Math.pow(1 - progress, 4);
+      const current = (ease * target).toFixed(decimals);
+
+      el.textContent = `${prefix}${current}${suffix}`;
+
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = `${prefix}${target.toFixed(decimals)}${suffix}`;
+      }
+    }
+    requestAnimationFrame(step);
+  };
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          runCounter(entry.target);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    counters.forEach(c => observer.observe(c));
+  } else {
+    counters.forEach(runCounter);
+  }
 }

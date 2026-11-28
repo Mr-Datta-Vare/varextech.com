@@ -218,10 +218,10 @@
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-white/10 text-xs font-mono text-slate-400">
-          <div><span class="text-cyan-400">Data Pipeline:</span> 1.8M Events/hr</div>
-          <div><span class="text-blue-400">Microservice Latency:</span> &lt; 18ms</div>
-          <div><span class="text-purple-400">Isolation:</span> Multi-Tenant RLS</div>
-          <div><span class="text-emerald-400">Fault Tolerance:</span> Auto-Healing</div>
+          <div><span class="text-cyan-400">Data Pipeline:</span> <span class="stat-counter font-bold text-white" data-target="1.8" data-decimals="1" data-suffix="M Events/hr">1.8M Events/hr</span></div>
+          <div><span class="text-blue-400">Microservice Latency:</span> <span class="stat-counter font-bold text-cyan-400" data-target="18" data-prefix="< " data-suffix="ms">&lt; 18ms</span></div>
+          <div><span class="text-purple-400">Isolation:</span> <span class="font-bold text-purple-300">100% Multi-Tenant RLS</span></div>
+          <div><span class="text-emerald-400">Fault Tolerance:</span> <span class="font-bold text-emerald-400">Auto-Healing / Zero Loss</span></div>
         </div>
       </div>
     </section>
