@@ -229,7 +229,10 @@
         </div>
 
         <!-- FORM CONTAINER -->
-        <form id="quote-form">
+        <form id="quote-form" action="https://formsubmit.co/manager@varextech.com" method="POST">
+          <input type="hidden" name="_subject" value="New Multi-Step Project Scope Inquiry - VareX Website">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
           
           <!-- STEP 1: SERVICE SELECTION -->
           <div class="wizard-step active space-y-6">
@@ -340,7 +343,7 @@
 
               <div>
                 <label class="block text-xs font-mono text-slate-300 mb-1">TECHNICAL SPECIFICATIONS / SPECIAL INTEGRATIONS</label>
-                <textarea rows="3" placeholder="e.g. Existing database schema, third-party payment gateways, compliance requirements..." class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm"></textarea>
+                <textarea name="specifications" rows="3" placeholder="e.g. Existing database schema, third-party payment gateways, compliance requirements..." class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm"></textarea>
               </div>
             </div>
 
@@ -420,22 +423,22 @@
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div class="space-y-1.5">
                   <label class="block text-xs font-mono text-slate-300">FULL NAME *</label>
-                  <input type="text" required placeholder="e.g. Dattatray Vare" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
+                  <input type="text" name="fullName" required placeholder="e.g. Dattatray Vare" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
                 </div>
                 <div class="space-y-1.5">
                   <label class="block text-xs font-mono text-slate-300">BUSINESS EMAIL *</label>
-                  <input type="email" required placeholder="e.g. manager@varextech.com" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
+                  <input type="email" name="email" required placeholder="e.g. manager@varextech.com" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
                 </div>
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div class="space-y-1.5">
                   <label class="block text-xs font-mono text-slate-300">COMPANY / ORGANIZATION</label>
-                  <input type="text" placeholder="e.g. Acme Innovations Ltd." class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
+                  <input type="text" name="company" placeholder="e.g. Acme Innovations Ltd." class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
                 </div>
                 <div class="space-y-1.5">
                   <label class="block text-xs font-mono text-slate-300">PHONE NUMBER *</label>
-                  <input type="tel" required placeholder="+91 9511954660" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
+                  <input type="tel" name="phone" required placeholder="+91 9511954660" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
                 </div>
               </div>
             </div>
@@ -460,9 +463,9 @@
           </div>
 
           <div class="space-y-2 max-w-md mx-auto">
-            <h2 class="font-heading text-3xl font-bold text-white">Inquiry Transmitted Successfully</h2>
+            <h2 class="font-heading text-3xl font-bold text-white">Inquiry Transmitted to manager@varextech.com</h2>
             <p class="text-slate-400 text-sm leading-relaxed">
-              Your technical requirements have been logged into our Pune engineering pipeline. An architectural lead will evaluate your scope and reach out within 24 business hours.
+              Your technical requirements have been emailed to our engineering lead in Pune. We will review and reach out within 24 business hours.
             </p>
           </div>
 
@@ -470,10 +473,14 @@
             <div class="text-[#00D4FF] font-bold pb-2 border-b border-white/5">ENGAGEMENT TELEMETRY:</div>
             <div>&bull; Review Center: Pune, Maharashtra, India</div>
             <div>&bull; Primary Contact: manager@varextech.com | +91 9511954660</div>
-            <div>&bull; Status: Assigned to Senior Solutions Architect</div>
+            <div>&bull; Status: Sent to Executive Management Inbox</div>
           </div>
 
-          <div class="pt-4">
+          <div class="pt-4 flex flex-wrap items-center justify-center gap-4">
+            <a href="https://wa.me/919511954660?text=Hello%20Dattatray%2C%20I%20have%20submitted%20a%20project%20quote%20request%20on%20the%20VareX%20Tech%20website." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 text-black font-mono font-bold text-xs uppercase hover:bg-emerald-400 transition-all">
+              <i data-lucide="message-square" class="w-3.5 h-3.5"></i>
+              <span>Connect on WhatsApp (+91 9511954660)</span>
+            </a>
             <a href="index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-900 border border-white/10 text-white font-mono text-xs uppercase hover:border-[#00D4FF]/40 transition-all">
               <span>Return to Homepage</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>

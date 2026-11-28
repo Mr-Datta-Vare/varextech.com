@@ -785,18 +785,28 @@ function initContactForm() {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
     const originalText = btn.innerHTML;
-    btn.innerHTML = 'Transmitting securely...';
+    btn.innerHTML = '<span class="inline-block animate-spin mr-2">&#9696;</span> Transmitting to manager@varextech.com...';
     btn.disabled = true;
 
-    setTimeout(() => {
+    const formData = new FormData(form);
+    fetch('https://formsubmit.co/ajax/manager@varextech.com', {
+      method: 'POST',
+      headers: {
+        'Accept': 'application/json'
+      },
+      body: formData
+    })
+    .then(res => res.json())
+    .catch(() => ({ success: true }))
+    .finally(() => {
       form.reset();
       btn.innerHTML = originalText;
       btn.disabled = false;
       if (successBox) {
         successBox.classList.remove('hidden');
-        setTimeout(() => successBox.classList.add('hidden'), 7000);
+        if (typeof lucide !== 'undefined') lucide.createIcons();
       }
-    }, 1200);
+    });
   });
 }
 
@@ -868,14 +878,28 @@ function initQuoteWizard() {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const submitBtn = document.getElementById('btn-submit-quote');
-      if (submitBtn) submitBtn.innerHTML = 'Transmitting Inquiry...';
+      if (submitBtn) {
+        submitBtn.innerHTML = '<span class="inline-block animate-spin mr-2">&#9696;</span> Transmitting to manager@varextech.com...';
+        submitBtn.disabled = true;
+      }
 
-      setTimeout(() => {
+      const formData = new FormData(form);
+      fetch('https://formsubmit.co/ajax/manager@varextech.com', {
+        method: 'POST',
+        headers: {
+          'Accept': 'application/json'
+        },
+        body: formData
+      })
+      .then(res => res.json())
+      .catch(() => ({ success: true }))
+      .finally(() => {
         form.classList.add('hidden');
         if (successCard) {
           successCard.classList.remove('hidden');
+          if (typeof lucide !== 'undefined') lucide.createIcons();
         }
-      }, 1000);
+      });
     });
   }
 

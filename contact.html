@@ -317,44 +317,59 @@
             </div>
 
             <!-- Success Alert (Shown upon submission) -->
-            <div id="contact-success-msg" class="hidden mb-6 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 font-mono text-xs flex items-center gap-3">
-              <i data-lucide="check-circle" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
-              <span>Thank you! Your message has been transmitted successfully. A VareX engineering lead will review and respond.</span>
+            <div id="contact-success-msg" class="hidden mb-6 p-5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 font-mono text-xs space-y-3">
+              <div class="flex items-center gap-3">
+                <i data-lucide="check-circle" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
+                <span class="font-bold">Inquiry Transmitted to manager@varextech.com!</span>
+              </div>
+              <p class="text-slate-300 text-xs font-sans">
+                Your message has been emailed directly to our executive engineering lead in Pune. You can also chat immediately on WhatsApp:
+              </p>
+              <div>
+                <a href="https://wa.me/919511954660?text=Hello%20Dattatray%2C%20I%20have%20sent%20an%20inquiry%20via%20the%20VareX%20Tech%20website." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-500 text-black font-bold text-xs uppercase font-mono hover:bg-emerald-400 transition-all">
+                  <i data-lucide="message-square" class="w-3.5 h-3.5"></i>
+                  <span>Chat on WhatsApp (+91 9511954660)</span>
+                </a>
+              </div>
             </div>
 
-            <form id="contact-form" class="space-y-4">
+            <form id="contact-form" action="https://formsubmit.co/manager@varextech.com" method="POST" class="space-y-4">
+              <input type="hidden" name="_subject" value="New Contact Inquiry via VareX Website">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_captcha" value="false">
+
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div class="space-y-1.5">
                   <label class="block text-xs font-mono text-slate-300">YOUR FULL NAME *</label>
-                  <input type="text" required placeholder="e.g. Dattatray Vare" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
+                  <input type="text" name="name" required placeholder="e.g. Dattatray Vare" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
                 </div>
                 <div class="space-y-1.5">
                   <label class="block text-xs font-mono text-slate-300">WORK EMAIL ADDRESS *</label>
-                  <input type="email" required placeholder="e.g. manager@varextech.com" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
+                  <input type="email" name="email" required placeholder="e.g. manager@varextech.com" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
                 </div>
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div class="space-y-1.5">
                   <label class="block text-xs font-mono text-slate-300">PHONE NUMBER</label>
-                  <input type="tel" placeholder="+91 9511954660" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
+                  <input type="tel" name="phone" placeholder="+91 9511954660" class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm">
                 </div>
                 <div class="space-y-1.5">
                   <label class="block text-xs font-mono text-slate-300">INTERESTED SERVICE</label>
-                  <select class="w-full px-4 py-3 rounded-xl bg-[#0D1424] border border-white/10 text-white focus:outline-none focus:border-[#00D4FF] text-sm">
-                    <option value="web">Web Development</option>
-                    <option value="android">Android Development</option>
-                    <option value="cloud">Cloud Solutions & DevOps</option>
-                    <option value="rpa">RPA & Automation</option>
-                    <option value="qa">QA & Software Testing</option>
-                    <option value="custom">Custom Software Development</option>
+                  <select name="service" class="w-full px-4 py-3 rounded-xl bg-[#0D1424] border border-white/10 text-white focus:outline-none focus:border-[#00D4FF] text-sm">
+                    <option value="Web Development">Web Development</option>
+                    <option value="Android Development">Android Development</option>
+                    <option value="Cloud Solutions & DevOps">Cloud Solutions & DevOps</option>
+                    <option value="RPA & Automation">RPA & Automation</option>
+                    <option value="QA & Software Testing">QA & Software Testing</option>
+                    <option value="Custom Software Development">Custom Software Development</option>
                   </select>
                 </div>
               </div>
 
               <div class="space-y-1.5">
                 <label class="block text-xs font-mono text-slate-300">PROJECT OVERVIEW / INQUIRY DETAILS *</label>
-                <textarea rows="4" required placeholder="Please describe your technical requirements, goals, or timeline..." class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm"></textarea>
+                <textarea name="message" rows="4" required placeholder="Please describe your technical requirements, goals, or timeline..." class="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white placeholder-slate-600 focus:outline-none focus:border-[#00D4FF] text-sm"></textarea>
               </div>
 
               <div class="pt-2">
