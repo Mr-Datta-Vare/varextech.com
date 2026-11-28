@@ -112,8 +112,14 @@
 
   <main class="pt-20">
     <!-- HERO SECTION -->
-    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
-      <div class="text-center max-w-4xl mx-auto space-y-6 reveal-on-scroll">
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5 relative overflow-hidden">
+      <!-- DYNAMIC PARTICLES CONSTELLATION & SCANNER -->
+      <div class="subpage-canvas-container">
+        <canvas class="subpage-bg-canvas"></canvas>
+      </div>
+      <div class="hero-scanline"></div>
+
+      <div class="text-center max-w-4xl mx-auto space-y-6 reveal-on-scroll relative z-10">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-500/10 border border-red-400/30 text-xs font-mono text-red-400">
           <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
           <span>PRACTICE DOMAIN: QUALITY ASSURANCE & DEFENSE</span>

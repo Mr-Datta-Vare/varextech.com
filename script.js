@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initScrollAnimations();
   initLucideIcons();
+  initSubpageHeroParticles();
 
   // Page-specific initializers (only fire if target elements exist)
   initThreeJSHero();
@@ -899,5 +900,131 @@ function initTimelineInteractive() {
       steps.forEach(s => s.classList.remove('active-step'));
       step.classList.add('active-step');
     });
+  });
+}
+
+/* ==========================================================================
+   15. SUBPAGE HERO INTERACTIVE PARTICLE CONSTELLATION & SCANNER
+   ========================================================================== */
+function initSubpageHeroParticles() {
+  const canvases = document.querySelectorAll('.subpage-bg-canvas');
+  if (!canvases.length) return;
+
+  canvases.forEach(canvas => {
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    let width = 0;
+    let height = 0;
+    let animationId = null;
+    let isVisible = true;
+
+    const resize = () => {
+      width = canvas.width = canvas.parentElement.clientWidth;
+      height = canvas.height = canvas.parentElement.clientHeight || 420;
+    };
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+
+    // Dynamic responsive particle count
+    const particleCount = Math.min(Math.floor((width * height) / 11000), 75);
+    const particles = [];
+    const colors = ['#00D4FF', '#2563EB', '#8B5CF6', '#EC4899'];
+
+    for (let i = 0; i < particleCount; i++) {
+      particles.push({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: (Math.random() - 0.5) * 0.55,
+        vy: (Math.random() - 0.5) * 0.55,
+        radius: Math.random() * 2 + 1,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      });
+    }
+
+    // Mouse Tracking Parallax Connection
+    let mouse = { x: -1000, y: -1000 };
+    window.addEventListener('mousemove', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      mouse.x = e.clientX - rect.left;
+      mouse.y = e.clientY - rect.top;
+    }, { passive: true });
+
+    function render() {
+      if (!isVisible) {
+        animationId = null;
+        return;
+      }
+      ctx.clearRect(0, 0, width, height);
+
+      for (let i = 0; i < particles.length; i++) {
+        const p1 = particles[i];
+
+        // Kinetic movement
+        p1.x += p1.vx;
+        p1.y += p1.vy;
+
+        if (p1.x < 0) p1.x = width;
+        else if (p1.x > width) p1.x = 0;
+        if (p1.y < 0) p1.y = height;
+        else if (p1.y > height) p1.y = 0;
+
+        // Reactive mouse connector
+        const dxMouse = p1.x - mouse.x;
+        const dyMouse = p1.y - mouse.y;
+        const distMouse = Math.sqrt(dxMouse * dxMouse + dyMouse * dyMouse);
+        if (distMouse < 140) {
+          ctx.beginPath();
+          ctx.moveTo(p1.x, p1.y);
+          ctx.lineTo(mouse.x, mouse.y);
+          ctx.strokeStyle = `rgba(0, 212, 255, ${(1 - distMouse / 140) * 0.45})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+
+        // Inter-particle glowing lines
+        for (let j = i + 1; j < particles.length; j++) {
+          const p2 = particles[j];
+          const dx = p1.x - p2.x;
+          const dy = p1.y - p2.y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < 115) {
+            const alpha = (1 - dist / 115) * 0.25;
+            ctx.beginPath();
+            ctx.moveTo(p1.x, p1.y);
+            ctx.lineTo(p2.x, p2.y);
+            ctx.strokeStyle = `rgba(0, 212, 255, ${alpha})`;
+            ctx.lineWidth = 0.8;
+            ctx.stroke();
+          }
+        }
+
+        // Draw node
+        ctx.beginPath();
+        ctx.arc(p1.x, p1.y, p1.radius, 0, Math.PI * 2);
+        ctx.fillStyle = p1.color;
+        ctx.shadowColor = p1.color;
+        ctx.shadowBlur = 6;
+        ctx.fill();
+        ctx.shadowBlur = 0;
+      }
+
+      animationId = requestAnimationFrame(render);
+    }
+    render();
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          const wasVisible = isVisible;
+          isVisible = entry.isIntersecting;
+          if (isVisible && !wasVisible && !animationId) {
+            render();
+          }
+        });
+      }, { threshold: 0.05 });
+      observer.observe(canvas);
+    }
   });
 }
