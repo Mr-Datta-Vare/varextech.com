@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enterprise Web Development Services | VareX Tech Solutions</title>
+  
+  <!-- Favicon / Browser Tab Brand Logo -->
+  <link rel="icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="shortcut icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="apple-touch-icon" href="assets/varex-brain-logo.png">
+  <meta name="description" content="Next-generation web development engineered by VareX Tech Solutions in Pune. Scalable Next.js, React, distributed micro-frontends, high-speed SSR, and resilient web APIs.">
+  <meta name="keywords" content="Web Development Pune, Next.js Development, React Enterprise Apps, Full-Stack Engineering, Modern Web Applications">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#070B14] text-slate-200 selection:bg-[#00D4FF] selection:text-[#070B14] min-h-screen cyber-grid font-body">
+
+  <div class="fixed inset-0 cyber-radial-overlay pointer-events-none z-0"></div>
+
+  <!-- NAVIGATION -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#070B14]/90 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40 group-hover:scale-105 transition-transform">
+          <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+        </div>
+        <div>
+          <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+            VAREX<span class="text-[#00D4FF]">TECH</span>
+          </span>
+          <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS &bull; PUNE</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        
+        <div class="dropdown-parent">
+          <a href="services.html" class="nav-link active flex items-center gap-1 py-2 text-[#00D4FF]">
+            Services
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="web-development.html" class="dropdown-item active">
+              <i data-lucide="globe" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Web Development</div><div class="text-xs text-slate-400">Next.js & full-stack web platforms</div></div>
+            </a>
+            <a href="android-development.html" class="dropdown-item">
+              <i data-lucide="smartphone" class="w-4 h-4 text-emerald-400"></i>
+              <div><div class="text-sm font-semibold text-white">Android Development</div><div class="text-xs text-slate-400">Native mobile apps & SDKs</div></div>
+            </a>
+            <a href="cloud.html" class="dropdown-item">
+              <i data-lucide="cloud" class="w-4 h-4 text-purple-400"></i>
+              <div><div class="text-sm font-semibold text-white">Cloud Solutions</div><div class="text-xs text-slate-400">AWS / DevOps & Kubernetes</div></div>
+            </a>
+            <a href="rpa.html" class="dropdown-item">
+              <i data-lucide="bot" class="w-4 h-4 text-amber-400"></i>
+              <div><div class="text-sm font-semibold text-white">RPA & Automation</div><div class="text-xs text-slate-400">Intelligent bot workflows</div></div>
+            </a>
+            <a href="qa.html" class="dropdown-item">
+              <i data-lucide="shield-check" class="w-4 h-4 text-red-400"></i>
+              <div><div class="text-sm font-semibold text-white">QA & Software Testing</div><div class="text-xs text-slate-400">Automated testing suites</div></div>
+            </a>
+            <a href="custom-software.html" class="dropdown-item">
+              <i data-lucide="cpu" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Custom Software</div><div class="text-xs text-slate-400">Bespoke software architecture</div></div>
+            </a>
+          </div>
+        </div>
+
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="get-a-quote.html" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs tracking-wider uppercase font-mono shadow-lg">
+          Get a Quote
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- HERO SECTION -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-4xl mx-auto space-y-6 reveal-on-scroll">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-xs font-mono text-[#00D4FF]">
+          <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+          <span>PRACTICE DOMAIN: WEB ENGINEERING</span>
+        </div>
+        <h1 class="font-heading text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          High-Velocity, Reactive <br>
+          <span class="text-shimmer">Web Applications</span>
+        </h1>
+        <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          From complex enterprise portals to distributed SaaS platforms, VareX Tech Solutions designs and engineers fault-tolerant web applications optimized for speed, search visibility, and frictionless interactions.
+        </p>
+      </div>
+
+      <!-- INTERACTIVE ANIMATED BROWSER WINDOW MOCKUP -->
+      <div class="mt-16 max-w-5xl mx-auto reveal-on-scroll">
+        
+        <!-- Viewport Switcher Controls -->
+        <div class="flex items-center justify-between pb-4">
+          <div class="flex items-center gap-2 text-xs font-mono text-slate-400">
+            <span class="w-2 h-2 rounded-full bg-cyan-400 pulsing-dot"></span>
+            <span>Interactive Device Simulation</span>
+          </div>
+          <div class="flex items-center gap-2 bg-[#0D1424] p-1 rounded-xl border border-white/10 text-xs font-mono">
+            <button id="btn-view-desktop" class="px-3 py-1.5 rounded-lg border border-cyan-400/50 bg-cyan-500/20 text-cyan-400 flex items-center gap-1.5 transition-all">
+              <i data-lucide="monitor" class="w-3.5 h-3.5"></i> Desktop
+            </button>
+            <button id="btn-view-tablet" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white flex items-center gap-1.5 transition-all">
+              <i data-lucide="tablet" class="w-3.5 h-3.5"></i> Tablet
+            </button>
+            <button id="btn-view-mobile" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white flex items-center gap-1.5 transition-all">
+              <i data-lucide="smartphone" class="w-3.5 h-3.5"></i> Mobile
+            </button>
+          </div>
+        </div>
+
+        <!-- Animated Browser Shell -->
+        <div id="web-preview-frame" class="browser-window mx-auto transition-all duration-500">
+          <!-- Top bar -->
+          <div class="bg-slate-900/90 px-4 py-3 border-b border-white/10 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+            </div>
+            <div class="w-2/3 max-w-md bg-black/60 rounded-lg px-3 py-1 text-xs font-mono text-slate-400 flex items-center gap-2 border border-white/5">
+              <i data-lucide="lock" class="w-3 h-3 text-cyan-400"></i>
+              <span class="truncate">https://app.varextech.com/enterprise-dashboard</span>
+            </div>
+            <div class="flex items-center gap-2 text-slate-500">
+              <i data-lucide="rotate-cw" class="w-3.5 h-3.5 hover:text-white cursor-pointer"></i>
+            </div>
+          </div>
+
+          <!-- Browser Inner Viewport Content -->
+          <div class="p-6 sm:p-8 bg-gradient-to-b from-[#0D1424] to-[#070B14] space-y-6">
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="text-[10px] font-mono text-[#00D4FF] tracking-wider uppercase">VareX Cloud Portal</span>
+                <h3 class="font-heading text-xl font-bold text-white">Live Operations Dashboard</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">
+                100% Core Web Vitals
+              </span>
+            </div>
+
+            <!-- Simulated App Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="p-4 rounded-xl bg-black/40 border border-white/5 space-y-1">
+                <div class="text-xs text-slate-400">Global Response Time</div>
+                <div class="font-heading text-2xl font-bold text-cyan-400">42ms</div>
+                <div class="text-[10px] font-mono text-emerald-400">&uarr; Cloudflare Edge Cached</div>
+              </div>
+              <div class="p-4 rounded-xl bg-black/40 border border-white/5 space-y-1">
+                <div class="text-xs text-slate-400">Active WebSocket Streams</div>
+                <div class="font-heading text-2xl font-bold text-white">14,290</div>
+                <div class="text-[10px] font-mono text-[#00D4FF]">&bull; Sub-10ms pub/sub</div>
+              </div>
+              <div class="p-4 rounded-xl bg-black/40 border border-white/5 space-y-1">
+                <div class="text-xs text-slate-400">SSR Hydration Latency</div>
+                <div class="font-heading text-2xl font-bold text-purple-400">0.18s</div>
+                <div class="text-[10px] font-mono text-purple-300">Next.js App Router</div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-black/50 border border-white/10 font-mono text-xs text-slate-300 flex items-center justify-between">
+              <span class="flex items-center gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
+                Production Deployment: Automated Canary Rollout Success
+              </span>
+              <span class="text-slate-500 text-[10px]">REGION: ASIA-SOUTH1 (PUNE)</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CORE ARCHITECTURAL PILLARS -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">Web Architecture Standards</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          How We Build Future-Proof Web Systems
+        </h2>
+        <p class="text-slate-400 text-base">
+          Every web system we deliver is engineered around four non-negotiable architectural foundations.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-[#00D4FF]">
+            <i data-lucide="zap" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Sub-Second Rendering</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Utilizing Next.js incremental static regeneration (ISR) and streaming server components for instantaneous page deliveries and optimal SEO crawling.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-400/30 flex items-center justify-center text-blue-400">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Enterprise Security</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Strict Content Security Policies (CSP), sanitized user inputs, encrypted JWT sessions, and protection against CSRF and cross-site injection attacks.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-400/30 flex items-center justify-center text-emerald-400">
+            <i data-lucide="smartphone" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Fluid Responsive Design</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Mobile-first CSS grid and flexbox architectures that respond flawlessly across ultrawide monitors, laptops, tablets, and smartphones.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-400/30 flex items-center justify-center text-purple-400">
+            <i data-lucide="share-2" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Real-Time Data Streams</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Bi-directional WebSockets and Server-Sent Events (SSE) powering live status telemetry, chat communications, and multi-user collaboration.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY STACK TABS & CODE EXPLORER -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6 space-y-6 reveal-on-scroll">
+          <span class="tech-badge">Clean Code Standard</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white tracking-tight">
+            Engineered with Modern TypeScript & Reactive Frameworks
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            We write clean, strictly-typed TypeScript code with zero unnecessary dependencies. Switch tabs to preview the modular patterns we utilize across modern web systems.
+          </p>
+
+          <!-- Code Tab Buttons -->
+          <div class="flex flex-wrap gap-2 pt-2">
+            <button class="code-tab-btn active px-3.5 py-1.5 rounded-lg border border-cyan-400 text-xs font-mono text-cyan-400 bg-cyan-500/10" data-lang="react">
+              Next.js Component
+            </button>
+            <button class="code-tab-btn px-3.5 py-1.5 rounded-lg border border-white/10 text-xs font-mono text-slate-400 hover:text-white" data-lang="api">
+              Edge API Route
+            </button>
+            <button class="code-tab-btn px-3.5 py-1.5 rounded-lg border border-white/10 text-xs font-mono text-slate-400 hover:text-white" data-lang="cache">
+              Redis Caching
+            </button>
+          </div>
+        </div>
+
+        <!-- Code Block Container -->
+        <div class="lg:col-span-6 reveal-on-scroll">
+          <div class="tech-card p-6 border-cyan-500/30 shadow-2xl relative font-mono text-xs">
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/10 text-slate-400">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span> /src/modules/realtime-feed.tsx</span>
+              <span class="text-xs text-[#00D4FF]">TYPESCRIPT</span>
+            </div>
+
+            <!-- React Snippet -->
+            <div class="code-snippet space-y-1.5 text-slate-300" data-lang="react">
+              <div class="text-purple-400">import { useMemo, useState } from 'react';</div>
+              <div class="text-purple-400">import { createClient } from '@varex/web-socket';</div>
+              <div class="pt-2 text-cyan-400">export const TelemetryFeed = ({ channelId }: FeedProps) =&gt; {</div>
+              <div class="text-slate-400 pl-4">const [status, setStatus] = useState&lt;FeedStatus&gt;('active');</div>
+              <div class="text-slate-400 pl-4">const socket = useMemo(() =&gt; createClient(channelId), [channelId]);</div>
+              <div class="text-slate-400 pl-4">return &lt;VirtualStreamList channel={socket} autoReconnect /&gt;;</div>
+              <div class="text-cyan-400">};</div>
+            </div>
+
+            <!-- API Snippet -->
+            <div class="code-snippet hidden space-y-1.5 text-slate-300" data-lang="api">
+              <div class="text-purple-400">import { NextRequest, NextResponse } from 'next/server';</div>
+              <div class="pt-2 text-cyan-400">export const runtime = 'edge';</div>
+              <div class="text-cyan-400">export async function GET(req: NextRequest) {</div>
+              <div class="text-slate-400 pl-4">const token = req.headers.get('authorization');</div>
+              <div class="text-slate-400 pl-4">if (!verifyJWT(token)) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });</div>
+              <div class="text-slate-400 pl-4">return NextResponse.json({ success: true, timestamp: Date.now() });</div>
+              <div class="text-cyan-400">}</div>
+            </div>
+
+            <!-- Cache Snippet -->
+            <div class="code-snippet hidden space-y-1.5 text-slate-300" data-lang="cache">
+              <div class="text-purple-400">import { Redis } from '@upstash/redis';</div>
+              <div class="pt-2 text-cyan-400">const redis = new Redis({ url: REDIS_URL, token: REDIS_TOKEN });</div>
+              <div class="text-cyan-400">export async function getCachedPayload(key: string) {</div>
+              <div class="text-slate-400 pl-4">const cached = await redis.get(key);</div>
+              <div class="text-slate-400 pl-4">if (cached) return JSON.parse(cached);</div>
+              <div class="text-slate-400 pl-4">const fresh = await queryPostgres(key);</div>
+              <div class="text-slate-400 pl-4">await redis.setex(key, 3600, JSON.stringify(fresh));</div>
+              <div class="text-slate-400 pl-4">return fresh;</div>
+              <div class="text-cyan-400">}</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FEATURED LIVE WEB DEPLOYMENTS -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">Live Commercial Systems</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          Featured Web Deployments
+        </h2>
+        <p class="text-slate-400 text-base">
+          High-performance commercial websites engineered by VareX with direct 1-click WhatsApp booking pipelines.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Deployment 1: Hotel Kalamjai -->
+        <div class="tech-card p-8 flex flex-col justify-between space-y-6 reveal-on-scroll">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs font-mono">
+              <span class="px-2.5 py-1 rounded-full bg-cyan-500/10 text-[#00D4FF] border border-cyan-400/20">HOSPITALITY WEB</span>
+              <span class="text-emerald-400 flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> LIVE SYSTEM</span>
+            </div>
+            <h3 class="font-heading text-2xl font-bold text-white">Hotel Kalamjai</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Modern digital hospitality website featuring dynamic digital dining menus, room previews, and an instant direct WhatsApp reservation booking integration.
+            </p>
+            <div class="p-4 rounded-xl bg-black/40 border border-white/5 space-y-1.5 text-xs font-mono text-slate-300">
+              <div>&bull; Sub-second mobile responsiveness & SEO optimization</div>
+              <div>&bull; 1-Click WhatsApp instant inquiry & table booking</div>
+              <div>&bull; Western Maharashtra regional tourist navigation</div>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+            <a href="https://hotelkalamjai.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-cyan-500/20 border border-cyan-400/40 text-xs font-mono text-[#00D4FF] hover:bg-cyan-500/30 transition-all">
+              <span>Visit hotelkalamjai.com</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <span class="text-xs font-mono text-emerald-400 flex items-center gap-1">
+              <i data-lucide="message-square" class="w-3.5 h-3.5"></i> WhatsApp Direct
+            </span>
+          </div>
+        </div>
+
+        <!-- Deployment 2: River Side Resort -->
+        <div class="tech-card p-8 flex flex-col justify-between space-y-6 reveal-on-scroll">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs font-mono">
+              <span class="px-2.5 py-1 rounded-full bg-cyan-500/10 text-[#00D4FF] border border-cyan-400/20">RESORT & TOURISM</span>
+              <span class="text-emerald-400 flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> LIVE SYSTEM</span>
+            </div>
+            <h3 class="font-heading text-2xl font-bold text-white">River Side Resort</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Full-featured luxury resort website showcasing riverside cottages, event venues, nature activities, and instant WhatsApp booking for families and corporate outings.
+            </p>
+            <div class="p-4 rounded-xl bg-black/40 border border-white/5 space-y-1.5 text-xs font-mono text-slate-300">
+              <div>&bull; Immersive visual photography galleries & cottage amenities</div>
+              <div>&bull; Direct WhatsApp package booking & tariff calculator</div>
+              <div>&bull; Google Maps directions & local weather integration</div>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+            <a href="https://www.riversideresort.in/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-cyan-500/20 border border-cyan-400/40 text-xs font-mono text-[#00D4FF] hover:bg-cyan-500/30 transition-all">
+              <span>Visit riversideresort.in</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <span class="text-xs font-mono text-emerald-400 flex items-center gap-1">
+              <i data-lucide="message-square" class="w-3.5 h-3.5"></i> WhatsApp Direct
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+      <div class="tech-card p-12 border-cyan-500/20 max-w-4xl mx-auto space-y-6">
+        <h2 class="font-heading text-3xl font-bold text-white">
+          Ready to Build Your Next Web Application?
+        </h2>
+        <p class="text-slate-400 text-sm max-w-xl mx-auto">
+          Contact our Pune web engineering group for architectural evaluation and technical planning.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="get-a-quote.html" class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-bold text-xs uppercase font-mono shadow-lg">
+            Request Web Project Quote
+          </a>
+          <a href="portfolio.html" class="px-6 py-3 rounded-xl bg-slate-900 border border-white/10 text-white font-semibold text-xs uppercase font-mono">
+            View Web Case Studies
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-[#070B14] py-16 px-4 sm:px-6 lg:px-8 text-sm">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+      <div class="lg:col-span-2 space-y-5">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40">
+            <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+              VAREX<span class="text-[#00D4FF]">TECH</span>
+            </span>
+            <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS</span>
+          </div>
+        </a>
+        <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+          VareX Tech Solutions is an advanced technology engineering company based in Pune, India. We architect scalable digital platforms, high-performance cloud infrastructure, intelligent automation systems, and mission-critical custom software.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Navigation</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="index.html" class="hover:text-[#00D4FF]">Home</a></li>
+          <li><a href="about.html" class="hover:text-[#00D4FF]">About Us</a></li>
+          <li><a href="services.html" class="hover:text-[#00D4FF]">All Services</a></li>
+          <li><a href="portfolio.html" class="hover:text-[#00D4FF]">Portfolio</a></li>
+          <li><a href="contact.html" class="hover:text-[#00D4FF]">Contact Us</a></li>
+          <li><a href="get-a-quote.html" class="hover:text-[#00D4FF]">Get a Quote</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Engineering</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="web-development.html" class="text-[#00D4FF]">Web Development</a></li>
+          <li><a href="android-development.html" class="hover:text-[#00D4FF]">Android Development</a></li>
+          <li><a href="cloud.html" class="hover:text-[#00D4FF]">Cloud Solutions</a></li>
+          <li><a href="rpa.html" class="hover:text-[#00D4FF]">RPA & Automation</a></li>
+          <li><a href="qa.html" class="hover:text-[#00D4FF]">QA & Software Testing</a></li>
+          <li><a href="custom-software.html" class="hover:text-[#00D4FF]">Custom Software</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Office & Contact</h4>
+        <div class="space-y-3 text-slate-400 text-sm">
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="map-pin" class="w-4 h-4 text-[#00D4FF] mt-1 flex-shrink-0"></i>
+            <span>Pune, Maharashtra, India</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="phone" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="tel:+919511954660" class="hover:text-white">+91 9511954660</a>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="mailto:manager@varextech.com" class="hover:text-white">manager@varextech.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500">
+      <div>&copy; 2026 VareX Tech Solutions. All rights reserved.</div>
+      <div>Pune, Maharashtra, India</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

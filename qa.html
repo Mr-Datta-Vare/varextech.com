@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QA & Software Testing Services | VareX Tech Solutions</title>
+  
+  <!-- Favicon / Browser Tab Brand Logo -->
+  <link rel="icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="shortcut icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="apple-touch-icon" href="assets/varex-brain-logo.png">
+  <meta name="description" content="Automated software quality assurance and testing by VareX Tech Solutions in Pune. Cypress, Playwright, performance load testing, API fuzzing, and OWASP security audits.">
+  <meta name="keywords" content="QA Services Pune, Software Testing Company, Cypress Automation, Performance Testing JMeter, Penetration Testing, End-to-End Test Suite">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#070B14] text-slate-200 selection:bg-[#00D4FF] selection:text-[#070B14] min-h-screen cyber-grid font-body">
+
+  <div class="fixed inset-0 cyber-radial-overlay pointer-events-none z-0"></div>
+
+  <!-- NAVIGATION -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#070B14]/90 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40 group-hover:scale-105 transition-transform">
+          <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+        </div>
+        <div>
+          <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+            VAREX<span class="text-[#00D4FF]">TECH</span>
+          </span>
+          <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS &bull; PUNE</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        
+        <div class="dropdown-parent">
+          <a href="services.html" class="nav-link active flex items-center gap-1 py-2 text-red-400">
+            Services
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="web-development.html" class="dropdown-item">
+              <i data-lucide="globe" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Web Development</div><div class="text-xs text-slate-400">Next.js & full-stack web platforms</div></div>
+            </a>
+            <a href="android-development.html" class="dropdown-item">
+              <i data-lucide="smartphone" class="w-4 h-4 text-emerald-400"></i>
+              <div><div class="text-sm font-semibold text-white">Android Development</div><div class="text-xs text-slate-400">Native mobile apps & SDKs</div></div>
+            </a>
+            <a href="cloud.html" class="dropdown-item">
+              <i data-lucide="cloud" class="w-4 h-4 text-purple-400"></i>
+              <div><div class="text-sm font-semibold text-white">Cloud Solutions</div><div class="text-xs text-slate-400">AWS / DevOps & Kubernetes</div></div>
+            </a>
+            <a href="rpa.html" class="dropdown-item">
+              <i data-lucide="bot" class="w-4 h-4 text-amber-400"></i>
+              <div><div class="text-sm font-semibold text-white">RPA & Automation</div><div class="text-xs text-slate-400">Intelligent bot workflows</div></div>
+            </a>
+            <a href="qa.html" class="dropdown-item active">
+              <i data-lucide="shield-check" class="w-4 h-4 text-red-400"></i>
+              <div><div class="text-sm font-semibold text-white">QA & Software Testing</div><div class="text-xs text-slate-400">Automated testing suites</div></div>
+            </a>
+            <a href="custom-software.html" class="dropdown-item">
+              <i data-lucide="cpu" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Custom Software</div><div class="text-xs text-slate-400">Bespoke software architecture</div></div>
+            </a>
+          </div>
+        </div>
+
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="get-a-quote.html" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs tracking-wider uppercase font-mono shadow-lg">
+          Get a Quote
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- HERO SECTION -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-4xl mx-auto space-y-6 reveal-on-scroll">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-500/10 border border-red-400/30 text-xs font-mono text-red-400">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+          <span>PRACTICE DOMAIN: QUALITY ASSURANCE & DEFENSE</span>
+        </div>
+        <h1 class="font-heading text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          Automated QA Testing & <br>
+          <span class="text-shimmer">Software Security Audits</span>
+        </h1>
+        <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          We protect your digital reputation by eliminating defects before code reaches production. End-to-end browser journeys, distributed stress load testing, API schema fuzzing, and OWASP vulnerability scans.
+        </p>
+      </div>
+
+      <!-- ANIMATED SCANNER HUD & LIVE TEST EXECUTION LOG -->
+      <div class="mt-16 max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch reveal-on-scroll">
+        
+        <!-- Scanner Radar Graphic -->
+        <div class="lg:col-span-5 tech-card p-6 border-red-500/30 relative overflow-hidden flex flex-col justify-between">
+          <div class="scanner-beam"></div>
+          
+          <div class="flex items-center justify-between pb-3 border-b border-white/10">
+            <span class="font-mono text-xs text-red-400 flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-red-500 pulsing-dot"></span> SCANNER ACTIVE
+            </span>
+            <span class="text-[10px] font-mono text-slate-400">PORT: 8080/443</span>
+          </div>
+
+          <div class="py-8 text-center space-y-3">
+            <div class="w-24 h-24 rounded-full border-2 border-red-500/40 mx-auto flex items-center justify-center relative">
+              <div class="w-16 h-16 rounded-full border border-red-400/60 animate-ping"></div>
+              <i data-lucide="shield-alert" class="w-8 h-8 text-red-400"></i>
+            </div>
+            <div class="font-heading text-xl font-bold text-white">0 Vulnerabilities Found</div>
+            <div class="text-xs font-mono text-emerald-400">All OWASP Security Rules Passed</div>
+          </div>
+
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-400">
+            <span>Regression Pass: 100%</span>
+            <span>Target: Staging Cluster</span>
+          </div>
+        </div>
+
+        <!-- Live Streaming Test Runner Log -->
+        <div class="lg:col-span-7 tech-card p-6 border-white/10 font-mono flex flex-col justify-between">
+          <div class="flex items-center justify-between pb-3 border-b border-white/10 text-xs">
+            <div class="flex items-center gap-2 text-slate-400">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+              <span>test-runner-automated-stream.log</span>
+            </div>
+            <span class="text-emerald-400 text-[10px]">PARALLEL WORKERS: 8</span>
+          </div>
+
+          <!-- Dynamic Container Populated by JS -->
+          <div id="qa-test-log" class="py-4 space-y-1.5 flex-1 min-h-[220px]">
+            <!-- Initial rows -->
+            <div class="flex items-center justify-between text-xs font-mono py-1 border-b border-white/5">
+              <div class="flex items-center gap-2">
+                <span class="px-1.5 py-0.5 rounded text-[10px] border text-emerald-400 bg-emerald-500/10 border-emerald-500/20">[PASS]</span>
+                <span class="text-slate-300">AuthJWT::VerifyTokenValidity()</span>
+              </div>
+              <span class="text-slate-500">12ms</span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-400">
+            <span class="text-cyan-400">Coverage: 96.4% Statement Coverage</span>
+            <span class="text-slate-500">CYPRESS &bull; PLAYWRIGHT</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CORE QA TESTING PILLARS -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">Testing Practices</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          Comprehensive Quality Engineering
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-red-500/10 border border-red-400/30 flex items-center justify-center text-red-400">
+            <i data-lucide="check-square" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">End-to-End UI Testing</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Automating real browser user journeys across Chrome, Safari, and Firefox using Cypress and Playwright to verify flows.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-400/30 flex items-center justify-center text-purple-400">
+            <i data-lucide="activity" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Performance & Stress</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Simulating up to 10,000 concurrent user sessions with Apache JMeter and k6 to identify memory leaks and database latency spikes.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-[#00D4FF]">
+            <i data-lucide="file-code-2" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">API Contract Fuzzing</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Validating REST and GraphQL endpoints with edge payloads, negative testing boundaries, and rate-limiting stress testing.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-400/30 flex items-center justify-center text-emerald-400">
+            <i data-lucide="lock" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Security & Penetration</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Scanning for SQL injection, Cross-Site Scripting (XSS), insecure direct object references, and token expiration flaws.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEST PIPELINE LIFECYCLE -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">Testing Gates</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          Automated Quality Gates in Every Release
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div class="tech-card p-6 border-white/10">
+          <div class="text-red-400 font-mono text-sm font-bold mb-2">GATE 01</div>
+          <h3 class="font-heading font-bold text-white text-base mb-2">Static Analysis</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">ESLint, SonarQube, and TypeScript compilers verify code style and detect dead code.</p>
+        </div>
+        <div class="tech-card p-6 border-white/10">
+          <div class="text-red-400 font-mono text-sm font-bold mb-2">GATE 02</div>
+          <h3 class="font-heading font-bold text-white text-base mb-2">Unit & Component</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Jest and Vitest validate functional outputs, state mutations, and mock boundaries.</p>
+        </div>
+        <div class="tech-card p-6 border-white/10">
+          <div class="text-red-400 font-mono text-sm font-bold mb-2">GATE 03</div>
+          <h3 class="font-heading font-bold text-white text-base mb-2">Integration Contracts</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Verifying that database schema changes do not break downstream API contracts.</p>
+        </div>
+        <div class="tech-card p-6 border-white/10">
+          <div class="text-red-400 font-mono text-sm font-bold mb-2">GATE 04</div>
+          <h3 class="font-heading font-bold text-white text-base mb-2">Production Staging E2E</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Full headless smoke runs on preview URL before promotion to production domain.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+      <div class="tech-card p-12 border-red-500/20 max-w-4xl mx-auto space-y-6">
+        <h2 class="font-heading text-3xl font-bold text-white">
+          Ensure Zero Production Regressions
+        </h2>
+        <p class="text-slate-400 text-sm max-w-xl mx-auto">
+          Contact our software testing team in Pune, India for automated test suite design or security audits.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="get-a-quote.html" class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-bold text-xs uppercase font-mono shadow-lg">
+            Request QA Audit Scope
+          </a>
+          <a href="contact.html" class="px-6 py-3 rounded-xl bg-slate-900 border border-white/10 text-white font-semibold text-xs uppercase font-mono">
+            Talk to QA Specialists
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-[#070B14] py-16 px-4 sm:px-6 lg:px-8 text-sm">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+      <div class="lg:col-span-2 space-y-5">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40">
+            <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+              VAREX<span class="text-[#00D4FF]">TECH</span>
+            </span>
+            <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS</span>
+          </div>
+        </a>
+        <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+          VareX Tech Solutions is an advanced technology engineering company based in Pune, India. We architect scalable digital platforms, high-performance cloud infrastructure, intelligent automation systems, and mission-critical custom software.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Navigation</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="index.html" class="hover:text-[#00D4FF]">Home</a></li>
+          <li><a href="about.html" class="hover:text-[#00D4FF]">About Us</a></li>
+          <li><a href="services.html" class="hover:text-[#00D4FF]">All Services</a></li>
+          <li><a href="portfolio.html" class="hover:text-[#00D4FF]">Portfolio</a></li>
+          <li><a href="contact.html" class="hover:text-[#00D4FF]">Contact Us</a></li>
+          <li><a href="get-a-quote.html" class="hover:text-[#00D4FF]">Get a Quote</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Engineering</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="web-development.html" class="hover:text-[#00D4FF]">Web Development</a></li>
+          <li><a href="android-development.html" class="hover:text-[#00D4FF]">Android Development</a></li>
+          <li><a href="cloud.html" class="hover:text-[#00D4FF]">Cloud Solutions</a></li>
+          <li><a href="rpa.html" class="hover:text-[#00D4FF]">RPA & Automation</a></li>
+          <li><a href="qa.html" class="text-red-400 font-semibold">QA & Software Testing</a></li>
+          <li><a href="custom-software.html" class="hover:text-[#00D4FF]">Custom Software</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Office & Contact</h4>
+        <div class="space-y-3 text-slate-400 text-sm">
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="map-pin" class="w-4 h-4 text-[#00D4FF] mt-1 flex-shrink-0"></i>
+            <span>Pune, Maharashtra, India</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="phone" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="tel:+919511954660" class="hover:text-white">+91 9511954660</a>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="mailto:manager@varextech.com" class="hover:text-white">manager@varextech.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500">
+      <div>&copy; 2026 VareX Tech Solutions. All rights reserved.</div>
+      <div>Pune, Maharashtra, India</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

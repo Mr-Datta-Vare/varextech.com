@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Services & Technology Practices | VareX Tech Solutions</title>
+  
+  <!-- Favicon / Browser Tab Brand Logo -->
+  <link rel="icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="shortcut icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="apple-touch-icon" href="assets/varex-brain-logo.png">
+  <meta name="description" content="Explore VareX Tech Solutions' six core engineering domains: Web Development, Android Apps, Cloud DevOps, RPA Automation, QA Testing, and Custom Software.">
+  <meta name="keywords" content="Software Services, Web Development Pune, Android App Development, Cloud Migration, Robotic Process Automation, Software Testing">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#070B14] text-slate-200 selection:bg-[#00D4FF] selection:text-[#070B14] min-h-screen cyber-grid font-body">
+
+  <div class="fixed inset-0 cyber-radial-overlay pointer-events-none z-0"></div>
+
+  <!-- NAVIGATION -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#070B14]/90 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40 group-hover:scale-105 transition-transform">
+          <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+        </div>
+        <div>
+          <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+            VAREX<span class="text-[#00D4FF]">TECH</span>
+          </span>
+          <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS &bull; PUNE</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        
+        <div class="dropdown-parent">
+          <a href="services.html" class="nav-link active flex items-center gap-1 py-2">
+            Services
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
+          </a>
+          <div class="dropdown-menu">
+            <div class="px-3 py-2 text-[10px] font-mono tracking-widest text-slate-500 uppercase border-b border-white/5 mb-1">
+              Engineering Practices
+            </div>
+            <a href="web-development.html" class="dropdown-item">
+              <i data-lucide="globe" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Web Development</div><div class="text-xs text-slate-400">High-performance digital web apps</div></div>
+            </a>
+            <a href="android-development.html" class="dropdown-item">
+              <i data-lucide="smartphone" class="w-4 h-4 text-emerald-400"></i>
+              <div><div class="text-sm font-semibold text-white">Android Development</div><div class="text-xs text-slate-400">Native mobile apps & SDKs</div></div>
+            </a>
+            <a href="cloud.html" class="dropdown-item">
+              <i data-lucide="cloud" class="w-4 h-4 text-purple-400"></i>
+              <div><div class="text-sm font-semibold text-white">Cloud Solutions</div><div class="text-xs text-slate-400">AWS / GCP & DevOps pipelines</div></div>
+            </a>
+            <a href="rpa.html" class="dropdown-item">
+              <i data-lucide="bot" class="w-4 h-4 text-amber-400"></i>
+              <div><div class="text-sm font-semibold text-white">RPA & Automation</div><div class="text-xs text-slate-400">Intelligent workflow bots</div></div>
+            </a>
+            <a href="qa.html" class="dropdown-item">
+              <i data-lucide="shield-check" class="w-4 h-4 text-red-400"></i>
+              <div><div class="text-sm font-semibold text-white">QA & Software Testing</div><div class="text-xs text-slate-400">Automated quality assurance</div></div>
+            </a>
+            <a href="custom-software.html" class="dropdown-item">
+              <i data-lucide="cpu" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Custom Software</div><div class="text-xs text-slate-400">Bespoke software architecture</div></div>
+            </a>
+            <div class="pt-2 border-t border-white/5 mt-1">
+              <a href="services.html" class="block text-center text-xs font-mono text-[#00D4FF] hover:underline py-1">View All Services &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="get-a-quote.html" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs tracking-wider uppercase font-mono shadow-lg shadow-[#00D4FF]/20 hover:shadow-[#00D4FF]/40 transition-all">
+          Get a Quote
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-[#070B14]/98 backdrop-blur-2xl border-b border-white/10 px-6 py-6 space-y-4">
+      <a href="index.html" class="block py-2 text-base font-medium text-slate-300">Home</a>
+      <a href="about.html" class="block py-2 text-base font-medium text-slate-300">About Us</a>
+      <a href="services.html" class="block py-2 text-base font-medium text-[#00D4FF]">All Services</a>
+      <a href="web-development.html" class="block text-sm text-slate-400 pl-4">&bull; Web Development</a>
+      <a href="android-development.html" class="block text-sm text-slate-400 pl-4">&bull; Android Development</a>
+      <a href="cloud.html" class="block text-sm text-slate-400 pl-4">&bull; Cloud Solutions</a>
+      <a href="rpa.html" class="block text-sm text-slate-400 pl-4">&bull; RPA & Automation</a>
+      <a href="qa.html" class="block text-sm text-slate-400 pl-4">&bull; QA & Software Testing</a>
+      <a href="custom-software.html" class="block text-sm text-slate-400 pl-4">&bull; Custom Software</a>
+      <a href="portfolio.html" class="block py-2 text-base font-medium text-slate-300">Portfolio</a>
+      <a href="contact.html" class="block py-2 text-base font-medium text-slate-300">Contact Us</a>
+      <a href="get-a-quote.html" class="block w-full py-3 text-center rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs uppercase font-mono mt-4">Get a Quote</a>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- HERO SECTION -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-4xl mx-auto space-y-6 reveal-on-scroll">
+        <span class="tech-badge">End-to-End Capabilities</span>
+        <h1 class="font-heading text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          Enterprise Technology Practices <br>
+          <span class="text-shimmer">Engineered for Reliability</span>
+        </h1>
+        <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          From full-stack web platforms and native Android mobile apps to containerized cloud architectures and intelligent RPA workflows, discover our core capabilities below.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6 COMPREHENSIVE SERVICE SECTIONS WITH INDIVIDUAL DEEP LINKS -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-24">
+      
+      <!-- 01: Web Development -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-xs font-mono text-[#00D4FF]">
+            <span>PRACTICE 01</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">
+            High-Performance Web Development
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            We engineer responsive, scalable web applications utilizing Next.js, React, Node.js, and modern headless architectures. Designed for fast server-side rendering, sub-second latency, and intuitive user experiences.
+          </p>
+          <div class="grid grid-cols-2 gap-4 text-xs font-mono text-slate-300">
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> Next.js SSR / SSG</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> REST & GraphQL APIs</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> WebSockets & Real-Time</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> SEO & Performance Core</div>
+          </div>
+          <div class="pt-2">
+            <a href="web-development.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-cyan-500/10 border border-cyan-400/40 text-xs font-mono uppercase text-[#00D4FF] hover:bg-cyan-500/20 transition-all">
+              <span>View Web Development Page & Mockups</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="tech-card p-6 border-cyan-500/20 shadow-xl space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span> web-architecture-node.js</span>
+              <span class="text-emerald-400">READY</span>
+            </div>
+            <div class="bg-black/50 p-4 rounded-lg font-mono text-xs text-slate-300 space-y-1">
+              <div class="text-purple-400">// Next.js Hybrid Architecture</div>
+              <div class="text-cyan-400">export async function getStaticProps() {</div>
+              <div class="text-slate-400 pl-4">const data = await fetchEdgeAPI('/v1/feed');</div>
+              <div class="text-slate-400 pl-4">return { props: { feed: data }, revalidate: 60 };</div>
+              <div class="text-cyan-400">}</div>
+            </div>
+            <div class="text-xs text-slate-400">
+              Optimized for Google Core Web Vitals with 95+ performance scores and edge caching.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02: Android Development -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
+        <div class="lg:col-span-6 order-2 lg:order-1">
+          <div class="tech-card p-6 border-emerald-500/20 shadow-xl space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span> android-jetpack-compose.kt</span>
+              <span class="text-emerald-400">COMPILED</span>
+            </div>
+            <div class="bg-black/50 p-4 rounded-lg font-mono text-xs text-slate-300 space-y-1">
+              <div class="text-purple-400">// Declarative Android UI</div>
+              <div class="text-emerald-400">@Composable fun TelemetryDashboard(state: AppState) {</div>
+              <div class="text-slate-400 pl-4">VareXCard(modifier = Modifier.fillMaxWidth()) {</div>
+              <div class="text-slate-400 pl-8">LiveTelemetryFeed(telemetry = state.metrics)</div>
+              <div class="text-slate-400 pl-4">}</div>
+              <div class="text-emerald-400">}</div>
+            </div>
+            <div class="text-xs text-slate-400">
+              Native Kotlin compilation with Coroutines, Room offline storage, and Jetpack architecture.
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-6 order-1 lg:order-2 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-400/30 text-xs font-mono text-emerald-400">
+            <span>PRACTICE 02</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">
+            Native Android Application Development
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            We build native Android applications utilizing modern Kotlin, Jetpack Compose, Coroutines, and MVVM / MVI architecture patterns. From consumer applications to enterprise field telemetry tools.
+          </p>
+          <div class="grid grid-cols-2 gap-4 text-xs font-mono text-slate-300">
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Jetpack Compose UI</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Room Offline Sync</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> BLE & Sensor Ops</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Google Play Standards</div>
+          </div>
+          <div class="pt-2">
+            <a href="android-development.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-500/10 border border-emerald-400/40 text-xs font-mono uppercase text-emerald-400 hover:bg-emerald-500/20 transition-all">
+              <span>View Android Development Page & 3D Phone</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03: Cloud Solutions -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-400/30 text-xs font-mono text-purple-400">
+            <span>PRACTICE 03</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">
+            Cloud Solutions & DevOps Engineering
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Infrastructure as Code (Terraform), Docker containerization, Kubernetes cluster management, automated CI/CD pipelines, and multi-cloud optimization on AWS, Google Cloud, and Azure.
+          </p>
+          <div class="grid grid-cols-2 gap-4 text-xs font-mono text-slate-300">
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-400"></i> Kubernetes Clusters</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-400"></i> Zero-Downtime Deployments</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-400"></i> Terraform / IaC</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-purple-400"></i> 24/7 APM Monitoring</div>
+          </div>
+          <div class="pt-2">
+            <a href="cloud.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-500/10 border border-purple-400/40 text-xs font-mono uppercase text-purple-400 hover:bg-purple-500/20 transition-all">
+              <span>View Cloud Solutions Page & Architecture</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="tech-card p-6 border-purple-500/20 shadow-xl space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-purple-400"></span> kubernetes-ingress.yaml</span>
+              <span class="text-purple-400">HEALTHY (100%)</span>
+            </div>
+            <div class="bg-black/50 p-4 rounded-lg font-mono text-xs text-slate-300 space-y-1">
+              <div class="text-purple-400">apiVersion: apps/v1</div>
+              <div class="text-slate-400">kind: Deployment</div>
+              <div class="text-slate-400">metadata: { name: "varex-core-service" }</div>
+              <div class="text-cyan-400">spec:</div>
+              <div class="text-slate-400 pl-4">replicas: 4</div>
+              <div class="text-slate-400 pl-4">strategy: { type: RollingUpdate }</div>
+            </div>
+            <div class="text-xs text-slate-400">
+              Multi-region failover and autoscaling with automated Prometheus alerts.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04: RPA & Automation -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
+        <div class="lg:col-span-6 order-2 lg:order-1">
+          <div class="tech-card p-6 border-amber-500/20 shadow-xl space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span> rpa-bot-pipeline.py</span>
+              <span class="text-amber-400">RUNNING (0 ERRORS)</span>
+            </div>
+            <div class="bg-black/50 p-4 rounded-lg font-mono text-xs text-slate-300 space-y-1">
+              <div class="text-purple-400"># Robotic Process Automation Task</div>
+              <div class="text-amber-400">def reconcile_erp_entries(batch):</div>
+              <div class="text-slate-400 pl-4">for doc in batch.ocr_parsed_invoices():</div>
+              <div class="text-slate-400 pl-8">validated = schema.verify(doc)</div>
+              <div class="text-slate-400 pl-8">erp_client.sync_ledger(validated)</div>
+              <div class="text-amber-400">return {"status": "success", "processed": len(batch)}</div>
+            </div>
+            <div class="text-xs text-slate-400">
+              Continuous unattended bot execution with automated human-in-the-loop fallback.
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-6 order-1 lg:order-2 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-400/30 text-xs font-mono text-amber-400">
+            <span>PRACTICE 04</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">
+            Robotic Process Automation (RPA)
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Eliminate repetitive operational overhead through software bots engineered on UiPath and custom Python runners. Automating invoice reconciliation, data extraction, document classification, and legacy system sync.
+          </p>
+          <div class="grid grid-cols-2 gap-4 text-xs font-mono text-slate-300">
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400"></i> Intelligent Document OCR</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400"></i> ERP & SAP Auto-Sync</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400"></i> Unattended Bot Fleet</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400"></i> 99.8% Process Accuracy</div>
+          </div>
+          <div class="pt-2">
+            <a href="rpa.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-amber-500/10 border border-amber-400/40 text-xs font-mono uppercase text-amber-400 hover:bg-amber-500/20 transition-all">
+              <span>View RPA Page & Workflow Visualizer</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 05: QA & Software Testing -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-400/30 text-xs font-mono text-red-400">
+            <span>PRACTICE 05</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">
+            QA & Software Testing
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Prevent production bugs and downtime with automated end-to-end testing pipelines, API fuzzing, performance load stress testing, and vulnerability audits before every software release.
+          </p>
+          <div class="grid grid-cols-2 gap-4 text-xs font-mono text-slate-300">
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-red-400"></i> Cypress & Playwright E2E</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-red-400"></i> JMeter Concurrency Testing</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-red-400"></i> API Contract Validation</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-red-400"></i> OWASP Vulnerability Scans</div>
+          </div>
+          <div class="pt-2">
+            <a href="qa.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-red-500/10 border border-red-400/40 text-xs font-mono uppercase text-red-400 hover:bg-red-500/20 transition-all">
+              <span>View QA Testing Page & Live HUD</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="tech-card p-6 border-red-500/20 shadow-xl space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-red-400"></span> test-suite-results.json</span>
+              <span class="text-emerald-400">ALL PASS (1,280 / 1,280)</span>
+            </div>
+            <div class="bg-black/50 p-4 rounded-lg font-mono text-xs text-slate-300 space-y-1">
+              <div class="text-emerald-400">&radic; Unit tests passed (940 tests) [0.84s]</div>
+              <div class="text-emerald-400">&radic; Integration contracts verified (210 APIs) [2.1s]</div>
+              <div class="text-emerald-400">&radic; E2E UI journeys validated across 4 browsers [14.2s]</div>
+              <div class="text-cyan-400">&bull; Code coverage: 96.4% statement coverage</div>
+            </div>
+            <div class="text-xs text-slate-400">
+              Zero tolerance for untested regressions in production deployments.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 06: Custom Software Development -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-on-scroll">
+        <div class="lg:col-span-6 order-2 lg:order-1">
+          <div class="tech-card p-6 border-cyan-500/20 shadow-xl space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span> enterprise-core-schema.sql</span>
+              <span class="text-cyan-400">ACTIVE SCHEMA</span>
+            </div>
+            <div class="bg-black/50 p-4 rounded-lg font-mono text-xs text-slate-300 space-y-1">
+              <div class="text-purple-400">-- High-Concurrency Multi-Tenant Architecture</div>
+              <div class="text-cyan-400">CREATE TABLE enterprise_organization (</div>
+              <div class="text-slate-400 pl-4">id UUID PRIMARY KEY DEFAULT gen_random_uuid(),</div>
+              <div class="text-slate-400 pl-4">tenant_identifier VARCHAR(64) UNIQUE NOT NULL,</div>
+              <div class="text-slate-400 pl-4">cluster_region VARCHAR(32) NOT NULL</div>
+              <div class="text-cyan-400">);</div>
+            </div>
+            <div class="text-xs text-slate-400">
+              Strict domain-driven design, transactional guarantees, and horizontal scalability.
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-6 order-1 lg:order-2 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-xs font-mono text-[#00D4FF]">
+            <span>PRACTICE 06</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">
+            Custom Software Development
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Tailor-made software systems crafted specifically around your proprietary operational workflows. We replace clunky legacy tooling with high-velocity internal tools, portals, and centralized data pipelines.
+          </p>
+          <div class="grid grid-cols-2 gap-4 text-xs font-mono text-slate-300">
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> Domain-Driven Design</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> Custom ERP & Portals</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> High-Throughput DBs</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i> Microservice Scalability</div>
+          </div>
+          <div class="pt-2">
+            <a href="custom-software.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-cyan-500/10 border border-cyan-400/40 text-xs font-mono uppercase text-[#00D4FF] hover:bg-cyan-500/20 transition-all">
+              <span>View Custom Software Page & Architecture</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- CONSULTATION CTA -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+      <div class="tech-card p-12 border-cyan-500/20 max-w-4xl mx-auto space-y-6">
+        <h2 class="font-heading text-3xl font-bold text-white">
+          Not Sure Which Practice Fits Your Project?
+        </h2>
+        <p class="text-slate-400 text-sm max-w-xl mx-auto">
+          Our engineering architects can assess your current system architecture and propose a clear technological roadmap.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="get-a-quote.html" class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-bold text-xs uppercase font-mono shadow-lg">
+            Get a Detailed Quote
+          </a>
+          <a href="contact.html" class="px-6 py-3 rounded-xl bg-slate-900 border border-white/10 text-white font-semibold text-xs uppercase font-mono">
+            Speak With an Engineer
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-[#070B14] py-16 px-4 sm:px-6 lg:px-8 text-sm">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+      <div class="lg:col-span-2 space-y-5">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40">
+            <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+              VAREX<span class="text-[#00D4FF]">TECH</span>
+            </span>
+            <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS</span>
+          </div>
+        </a>
+        <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+          VareX Tech Solutions is an advanced technology engineering company based in Pune, India. We architect scalable digital platforms, high-performance cloud infrastructure, intelligent automation systems, and mission-critical custom software.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Navigation</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="index.html" class="hover:text-[#00D4FF]">Home</a></li>
+          <li><a href="about.html" class="hover:text-[#00D4FF]">About Us</a></li>
+          <li><a href="services.html" class="hover:text-[#00D4FF]">All Services</a></li>
+          <li><a href="portfolio.html" class="hover:text-[#00D4FF]">Portfolio</a></li>
+          <li><a href="contact.html" class="hover:text-[#00D4FF]">Contact Us</a></li>
+          <li><a href="get-a-quote.html" class="hover:text-[#00D4FF]">Get a Quote</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Engineering</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="web-development.html" class="hover:text-[#00D4FF]">Web Development</a></li>
+          <li><a href="android-development.html" class="hover:text-[#00D4FF]">Android Development</a></li>
+          <li><a href="cloud.html" class="hover:text-[#00D4FF]">Cloud Solutions</a></li>
+          <li><a href="rpa.html" class="hover:text-[#00D4FF]">RPA & Automation</a></li>
+          <li><a href="qa.html" class="hover:text-[#00D4FF]">QA & Software Testing</a></li>
+          <li><a href="custom-software.html" class="hover:text-[#00D4FF]">Custom Software</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Office & Contact</h4>
+        <div class="space-y-3 text-slate-400 text-sm">
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="map-pin" class="w-4 h-4 text-[#00D4FF] mt-1 flex-shrink-0"></i>
+            <span>Pune, Maharashtra, India</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="phone" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="tel:+919511954660" class="hover:text-white">+91 9511954660</a>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="mailto:manager@varextech.com" class="hover:text-white">manager@varextech.com</a>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="mailto:hr@varextech.com" class="hover:text-white">hr@varextech.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500">
+      <div>&copy; 2026 VareX Tech Solutions. All rights reserved.</div>
+      <div>Pune, Maharashtra, India</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

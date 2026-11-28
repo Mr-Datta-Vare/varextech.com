@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | VareX Tech Solutions &bull; Pune Engineering Hub</title>
+  
+  <!-- Favicon / Browser Tab Brand Logo -->
+  <link rel="icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="shortcut icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="apple-touch-icon" href="assets/varex-brain-logo.png">
+  <meta name="description" content="Discover VareX Tech Solutions: Pune-headquartered technology company delivering robust custom software, robotic automation, and cloud-native digital platforms.">
+  <meta name="keywords" content="About VareX Tech, Pune IT Company, Software Engineering Pune, Tech Vision, Engineering Values">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#070B14] text-slate-200 selection:bg-[#00D4FF] selection:text-[#070B14] min-h-screen cyber-grid font-body">
+
+  <div class="fixed inset-0 cyber-radial-overlay pointer-events-none z-0"></div>
+
+  <!-- NAVIGATION -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#070B14]/90 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40 group-hover:scale-105 transition-transform">
+          <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+        </div>
+        <div>
+          <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+            VAREX<span class="text-[#00D4FF]">TECH</span>
+          </span>
+          <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS &bull; PUNE</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About Us</a>
+        
+        <div class="dropdown-parent">
+          <a href="services.html" class="nav-link flex items-center gap-1 py-2">
+            Services
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
+          </a>
+          <div class="dropdown-menu">
+            <div class="px-3 py-2 text-[10px] font-mono tracking-widest text-slate-500 uppercase border-b border-white/5 mb-1">
+              Engineering Practices
+            </div>
+            <a href="web-development.html" class="dropdown-item">
+              <i data-lucide="globe" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Web Development</div><div class="text-xs text-slate-400">Modern web architectures</div></div>
+            </a>
+            <a href="android-development.html" class="dropdown-item">
+              <i data-lucide="smartphone" class="w-4 h-4 text-emerald-400"></i>
+              <div><div class="text-sm font-semibold text-white">Android Development</div><div class="text-xs text-slate-400">Native mobile apps</div></div>
+            </a>
+            <a href="cloud.html" class="dropdown-item">
+              <i data-lucide="cloud" class="w-4 h-4 text-purple-400"></i>
+              <div><div class="text-sm font-semibold text-white">Cloud Solutions</div><div class="text-xs text-slate-400">AWS / DevOps engineering</div></div>
+            </a>
+            <a href="rpa.html" class="dropdown-item">
+              <i data-lucide="bot" class="w-4 h-4 text-amber-400"></i>
+              <div><div class="text-sm font-semibold text-white">RPA & Automation</div><div class="text-xs text-slate-400">Intelligent bot workflows</div></div>
+            </a>
+            <a href="qa.html" class="dropdown-item">
+              <i data-lucide="shield-check" class="w-4 h-4 text-red-400"></i>
+              <div><div class="text-sm font-semibold text-white">QA & Software Testing</div><div class="text-xs text-slate-400">Automated testing suites</div></div>
+            </a>
+            <a href="custom-software.html" class="dropdown-item">
+              <i data-lucide="cpu" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Custom Software</div><div class="text-xs text-slate-400">Bespoke software systems</div></div>
+            </a>
+            <div class="pt-2 border-t border-white/5 mt-1">
+              <a href="services.html" class="block text-center text-xs font-mono text-[#00D4FF] hover:underline py-1">View All Services &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="get-a-quote.html" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs tracking-wider uppercase font-mono shadow-lg shadow-[#00D4FF]/20 hover:shadow-[#00D4FF]/40 transition-all">
+          Get a Quote
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-[#070B14]/98 backdrop-blur-2xl border-b border-white/10 px-6 py-6 space-y-4">
+      <a href="index.html" class="block py-2 text-base font-medium text-slate-300">Home</a>
+      <a href="about.html" class="block py-2 text-base font-medium text-[#00D4FF]">About Us</a>
+      <a href="services.html" class="block py-2 text-base font-medium text-slate-300">All Services</a>
+      <a href="portfolio.html" class="block py-2 text-base font-medium text-slate-300">Portfolio</a>
+      <a href="contact.html" class="block py-2 text-base font-medium text-slate-300">Contact Us</a>
+      <a href="get-a-quote.html" class="block w-full py-3 text-center rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs uppercase font-mono mt-4">Get a Quote</a>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- 1. HERO SECTION -->
+    <section class="relative py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5 overflow-hidden">
+      <div class="text-center max-w-4xl mx-auto space-y-6 reveal-on-scroll">
+        <span class="tech-badge">Company Profile & Culture</span>
+        <h1 class="font-heading text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          Architecting Resilient Technology for <br>
+          <span class="text-shimmer">Modern Enterprise Challenges</span>
+        </h1>
+        <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          Headquartered in Pune, Maharashtra, VareX Tech Solutions combines rigorous engineering disciplines with agile delivery to build software platforms that empower business agility and automated operational excellence.
+        </p>
+      </div>
+
+      <!-- Quick Highlights Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16 max-w-5xl mx-auto">
+        <div class="tech-card p-6 border-cyan-500/20 text-center space-y-2">
+          <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-[#00D4FF] mx-auto mb-3">
+            <i data-lucide="map-pin" class="w-5 h-5"></i>
+          </div>
+          <div class="font-heading text-lg font-bold text-white">Pune Engineering Hub</div>
+          <p class="text-xs text-slate-400">Strategically situated in Pune, Maharashtra – one of India’s foremost technology and engineering innovation corridors.</p>
+        </div>
+
+        <div class="tech-card p-6 border-blue-500/20 text-center space-y-2">
+          <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-400/30 flex items-center justify-center text-blue-400 mx-auto mb-3">
+            <i data-lucide="layers" class="w-5 h-5"></i>
+          </div>
+          <div class="font-heading text-lg font-bold text-white">Modular Software Delivery</div>
+          <p class="text-xs text-slate-400">Microservice architectures and atomic design principles that ensure seamless feature releases and maintainable codebases.</p>
+        </div>
+
+        <div class="tech-card p-6 border-purple-500/20 text-center space-y-2">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-400/30 flex items-center justify-center text-purple-400 mx-auto mb-3">
+            <i data-lucide="cpu" class="w-5 h-5"></i>
+          </div>
+          <div class="font-heading text-lg font-bold text-white">Intelligent Automation</div>
+          <p class="text-xs text-slate-400">Unifying software interfaces with robotic process automation to eliminate manual workflows and maximize operational speed.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MISSION & VISION PARALLAX STORYTELLING -->
+    <section class="py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        <!-- Mission Card -->
+        <div class="tech-card p-10 border-cyan-500/30 relative reveal-on-scroll">
+          <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-[#00D4FF] mb-6">
+            <i data-lucide="compass" class="w-6 h-6"></i>
+          </div>
+          <span class="text-xs font-mono uppercase tracking-widest text-[#00D4FF]">OUR CORE MISSION</span>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-white mt-2 mb-4">
+            Democratizing Enterprise-Grade Digital Capabilities
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Our mission is to engineer high-performance software infrastructure and intelligent automation workflows that eliminate human toil, accelerate business productivity, and provide businesses with bulletproof digital foundations.
+          </p>
+          <div class="mt-6 pt-6 border-t border-white/5 flex items-center gap-3 text-xs font-mono text-slate-300">
+            <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
+            <span>Zero Technical Debt Principle &bull; Verified Quality</span>
+          </div>
+        </div>
+
+        <!-- Vision Card -->
+        <div class="tech-card p-10 border-purple-500/30 relative reveal-on-scroll">
+          <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-400/30 flex items-center justify-center text-purple-400 mb-6">
+            <i data-lucide="eye" class="w-6 h-6"></i>
+          </div>
+          <span class="text-xs font-mono uppercase tracking-widest text-purple-400">OUR LONG-TERM VISION</span>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-white mt-2 mb-4">
+            Leading Next-Wave Intelligent Automation & Platforms
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            We envision an ecosystem where businesses run seamlessly on self-healing cloud microservices, reactive mobile experiences, and automated robotic pipelines—delivering superior user value with maximum computational efficiency.
+          </p>
+          <div class="mt-6 pt-6 border-t border-white/5 flex items-center gap-3 text-xs font-mono text-slate-300">
+            <i data-lucide="check-circle" class="w-4 h-4 text-purple-400"></i>
+            <span>Continuous Innovation &bull; Cloud-Native Resilience</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. ANIMATED ENGINEERING TIMELINE -->
+    <section class="py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">The VareX Engineering Methodology</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          How We Architect & Execute
+        </h2>
+        <p class="text-slate-400 text-base">
+          Hover over each development milestone to inspect our software delivery framework.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        
+        <div class="timeline-step active-step tech-card p-6 cursor-pointer border-white/10 hover:border-cyan-400 transition-all">
+          <div class="w-9 h-9 rounded-full bg-cyan-500/20 text-[#00D4FF] font-mono font-bold flex items-center justify-center text-xs mb-4 timeline-node">
+            01
+          </div>
+          <h3 class="font-heading font-bold text-white text-base mb-2">Discovery & Architecture</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Comprehensive requirements analysis, system sequence modeling, database schema drafting, and cloud topology design.
+          </p>
+        </div>
+
+        <div class="timeline-step tech-card p-6 cursor-pointer border-white/10 hover:border-cyan-400 transition-all">
+          <div class="w-9 h-9 rounded-full bg-slate-800 text-slate-400 font-mono font-bold flex items-center justify-center text-xs mb-4 timeline-node">
+            02
+          </div>
+          <h3 class="font-heading font-bold text-white text-base mb-2">Modular Prototyping</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Rapid iterative UI/UX components, database ORM setup, microservice contract specification, and test-driven scaffolding.
+          </p>
+        </div>
+
+        <div class="timeline-step tech-card p-6 cursor-pointer border-white/10 hover:border-cyan-400 transition-all">
+          <div class="w-9 h-9 rounded-full bg-slate-800 text-slate-400 font-mono font-bold flex items-center justify-center text-xs mb-4 timeline-node">
+            03
+          </div>
+          <h3 class="font-heading font-bold text-white text-base mb-2">Full CI/CD & Automation</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Automated test harnesses, security vulnerability validation, containerization with Docker, and staged zero-downtime deployment.
+          </p>
+        </div>
+
+        <div class="timeline-step tech-card p-6 cursor-pointer border-white/10 hover:border-cyan-400 transition-all">
+          <div class="w-9 h-9 rounded-full bg-slate-800 text-slate-400 font-mono font-bold flex items-center justify-center text-xs mb-4 timeline-node">
+            04
+          </div>
+          <h3 class="font-heading font-bold text-white text-base mb-2">Telemetry & Maintenance</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Real-time APM telemetry, distributed log aggregation, scheduled robotic process audits, and proactive performance upgrades.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE CORE VALUES (3D CARDS) -->
+    <section class="py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">Guiding Principles</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          Values That Define Every Commit
+        </h2>
+        <p class="text-slate-400 text-base">
+          Our engineering culture is rooted in craftsmanship, transparency, and relentless focus on measurable client outcomes.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <div class="tech-card p-6 space-y-4 group">
+          <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-[#00D4FF] group-hover:scale-110 transition-transform">
+            <i data-lucide="shield" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Architectural Integrity</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            We avoid quick shortcuts that accumulate technical debt. Systems are designed to scale cleanly through years of evolving demands.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4 group">
+          <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-400/30 flex items-center justify-center text-blue-400 group-hover:scale-110 transition-transform">
+            <i data-lucide="terminal" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Radical Transparency</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Direct communication with the engineers writing the code. Clear status metrics, sprint reviews, and no opaque overhead.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4 group">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-400/30 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform">
+            <i data-lucide="cpu" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Automation First</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            If a process can be automated, we build the robot or pipeline to automate it, freeing human talent for high-value strategic execution.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4 group">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-400/30 flex items-center justify-center text-purple-400 group-hover:scale-110 transition-transform">
+            <i data-lucide="globe-2" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">International Benchmark</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Operating from Pune, India, with world-class engineering patterns that serve organizations across time zones and global regions.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. CALL TO ACTION -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center space-y-8">
+      <div class="tech-card p-12 border-cyan-500/20 max-w-4xl mx-auto space-y-6">
+        <h2 class="font-heading text-3xl font-bold text-white">
+          Collaborate With Our Engineering Team
+        </h2>
+        <p class="text-slate-400 text-sm max-w-xl mx-auto">
+          Whether you need a dedicated software team, an end-to-end cloud migration, or an RPA workflow pipeline, VareX Tech Solutions is ready to deliver.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="get-a-quote.html" class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-bold text-xs uppercase font-mono shadow-lg">
+            Request Project Scope
+          </a>
+          <a href="contact.html" class="px-6 py-3 rounded-xl bg-slate-900 border border-white/10 text-white font-semibold text-xs uppercase font-mono">
+            Get In Touch
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-[#070B14] py-16 px-4 sm:px-6 lg:px-8 text-sm">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+      <div class="lg:col-span-2 space-y-5">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40">
+            <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+              VAREX<span class="text-[#00D4FF]">TECH</span>
+            </span>
+            <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS</span>
+          </div>
+        </a>
+        <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+          VareX Tech Solutions is an advanced technology engineering company based in Pune, India. We architect scalable digital platforms, high-performance cloud infrastructure, intelligent automation systems, and mission-critical custom software.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Navigation</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="index.html" class="hover:text-[#00D4FF]">Home</a></li>
+          <li><a href="about.html" class="hover:text-[#00D4FF]">About Us</a></li>
+          <li><a href="services.html" class="hover:text-[#00D4FF]">All Services</a></li>
+          <li><a href="portfolio.html" class="hover:text-[#00D4FF]">Portfolio</a></li>
+          <li><a href="contact.html" class="hover:text-[#00D4FF]">Contact Us</a></li>
+          <li><a href="get-a-quote.html" class="hover:text-[#00D4FF]">Get a Quote</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Engineering</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="web-development.html" class="hover:text-[#00D4FF]">Web Development</a></li>
+          <li><a href="android-development.html" class="hover:text-[#00D4FF]">Android Development</a></li>
+          <li><a href="cloud.html" class="hover:text-[#00D4FF]">Cloud Solutions</a></li>
+          <li><a href="rpa.html" class="hover:text-[#00D4FF]">RPA & Automation</a></li>
+          <li><a href="qa.html" class="hover:text-[#00D4FF]">QA & Software Testing</a></li>
+          <li><a href="custom-software.html" class="hover:text-[#00D4FF]">Custom Software</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Office & Contact</h4>
+        <div class="space-y-3 text-slate-400 text-sm">
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="map-pin" class="w-4 h-4 text-[#00D4FF] mt-1 flex-shrink-0"></i>
+            <span>Pune, Maharashtra, India</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="phone" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="tel:+919511954660" class="hover:text-white">+91 9511954660</a>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="mailto:manager@varextech.com" class="hover:text-white">manager@varextech.com</a>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="mailto:hr@varextech.com" class="hover:text-white">hr@varextech.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500">
+      <div>&copy; 2026 VareX Tech Solutions. All rights reserved.</div>
+      <div>Pune, Maharashtra, India</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

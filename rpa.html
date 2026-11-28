@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RPA & Intelligent Process Automation | VareX Tech Solutions</title>
+  
+  <!-- Favicon / Browser Tab Brand Logo -->
+  <link rel="icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="shortcut icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="apple-touch-icon" href="assets/varex-brain-logo.png">
+  <meta name="description" content="Automate enterprise workflows with robotic process automation (RPA) by VareX Tech Solutions in Pune. UiPath, Python bots, intelligent OCR parsing, and seamless ERP data reconciliation.">
+  <meta name="keywords" content="RPA Solutions Pune, Robotic Process Automation, UiPath Development, Python Automation Bots, Enterprise Workflow Automation, Document OCR">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#070B14] text-slate-200 selection:bg-[#00D4FF] selection:text-[#070B14] min-h-screen cyber-grid font-body">
+
+  <div class="fixed inset-0 cyber-radial-overlay pointer-events-none z-0"></div>
+
+  <!-- NAVIGATION -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#070B14]/90 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40 group-hover:scale-105 transition-transform">
+          <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+        </div>
+        <div>
+          <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+            VAREX<span class="text-[#00D4FF]">TECH</span>
+          </span>
+          <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS &bull; PUNE</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        
+        <div class="dropdown-parent">
+          <a href="services.html" class="nav-link active flex items-center gap-1 py-2 text-amber-400">
+            Services
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="web-development.html" class="dropdown-item">
+              <i data-lucide="globe" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Web Development</div><div class="text-xs text-slate-400">Next.js & full-stack web platforms</div></div>
+            </a>
+            <a href="android-development.html" class="dropdown-item">
+              <i data-lucide="smartphone" class="w-4 h-4 text-emerald-400"></i>
+              <div><div class="text-sm font-semibold text-white">Android Development</div><div class="text-xs text-slate-400">Native mobile apps & SDKs</div></div>
+            </a>
+            <a href="cloud.html" class="dropdown-item">
+              <i data-lucide="cloud" class="w-4 h-4 text-purple-400"></i>
+              <div><div class="text-sm font-semibold text-white">Cloud Solutions</div><div class="text-xs text-slate-400">AWS / DevOps & Kubernetes</div></div>
+            </a>
+            <a href="rpa.html" class="dropdown-item active">
+              <i data-lucide="bot" class="w-4 h-4 text-amber-400"></i>
+              <div><div class="text-sm font-semibold text-white">RPA & Automation</div><div class="text-xs text-slate-400">Intelligent bot workflows</div></div>
+            </a>
+            <a href="qa.html" class="dropdown-item">
+              <i data-lucide="shield-check" class="w-4 h-4 text-red-400"></i>
+              <div><div class="text-sm font-semibold text-white">QA & Software Testing</div><div class="text-xs text-slate-400">Automated testing suites</div></div>
+            </a>
+            <a href="custom-software.html" class="dropdown-item">
+              <i data-lucide="cpu" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Custom Software</div><div class="text-xs text-slate-400">Bespoke software architecture</div></div>
+            </a>
+          </div>
+        </div>
+
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="get-a-quote.html" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs tracking-wider uppercase font-mono shadow-lg">
+          Get a Quote
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- HERO SECTION -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-4xl mx-auto space-y-6 reveal-on-scroll">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/30 text-xs font-mono text-amber-400">
+          <i data-lucide="bot" class="w-3.5 h-3.5"></i>
+          <span>PRACTICE DOMAIN: ROBOTIC PROCESS AUTOMATION</span>
+        </div>
+        <h1 class="font-heading text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          Eliminate Operational Friction with <br>
+          <span class="text-shimmer">Intelligent RPA Bots</span>
+        </h1>
+        <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          VareX Tech Solutions builds autonomous software robots that ingest unstructured documents, execute multi-system ERP reconciliations, and synchronize cross-platform data with zero human error.
+        </p>
+      </div>
+
+      <!-- INTERACTIVE WORKFLOW NODES CANVAS (DYNAMIC CONNECTIONS) -->
+      <div class="mt-16 max-w-5xl mx-auto tech-card p-6 border-amber-500/30 relative overflow-hidden reveal-on-scroll">
+        <div class="flex items-center justify-between pb-4 border-b border-white/10 mb-2">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-400 pulsing-dot"></span>
+            <span class="font-mono text-xs text-white">Dynamic Workflow Orchestration & Data Highway</span>
+          </div>
+          <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">
+            BOT STATUS: UNATTENDED EXECUTION
+          </span>
+        </div>
+        
+        <div class="relative w-full h-72 sm:h-80">
+          <canvas id="rpa-workflow-canvas" class="w-full h-full block"></canvas>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-white/10 text-xs font-mono text-slate-400">
+          <div><span class="text-amber-400">Cycle Time:</span> 1.4s / Document</div>
+          <div><span class="text-cyan-400">Extraction Fidelity:</span> 99.8%</div>
+          <div><span class="text-emerald-400">Operational Labor:</span> -85% Toil</div>
+          <div><span class="text-purple-400">Audit Trail:</span> 100% Immutable</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE VS AFTER WORKFLOW COMPARISON -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">Comparative Analysis</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          Manual Processing vs. VareX RPA Bots
+        </h2>
+        <p class="text-slate-400 text-base">
+          See the tangible operational transformation when repetitive workflows are migrated to intelligent automation.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Manual Workflow -->
+        <div class="tech-card p-8 border-red-500/20 bg-red-950/10 space-y-4">
+          <div class="flex items-center justify-between pb-3 border-b border-white/10">
+            <span class="font-heading text-lg font-bold text-red-400">Traditional Manual Process</span>
+            <span class="text-xs font-mono text-red-400">HIGH HUMAN TOIL</span>
+          </div>
+          <ul class="space-y-3 text-xs font-mono text-slate-400">
+            <li class="flex items-start gap-2">
+              <span class="text-red-400">&times;</span>
+              <span>Employees manually download email attachments and PDFs</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-400">&times;</span>
+              <span>Manual copy-pasting into ERP / accounting systems</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-400">&times;</span>
+              <span>Typing errors, missed invoices, and delayed vendor payments</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-400">&times;</span>
+              <span>Average turnaround: 24 to 72 hours per invoice batch</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- VareX RPA Bot Workflow -->
+        <div class="tech-card p-8 border-emerald-500/30 bg-emerald-950/10 space-y-4">
+          <div class="flex items-center justify-between pb-3 border-b border-white/10">
+            <span class="font-heading text-lg font-bold text-emerald-400">VareX Autonomous RPA Pipeline</span>
+            <span class="text-xs font-mono text-emerald-400">AUTOMATED & INSTANT</span>
+          </div>
+          <ul class="space-y-3 text-xs font-mono text-slate-300">
+            <li class="flex items-start gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+              <span>Webhook or mailbox listener automatically triggers bot upon arrival</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+              <span>OCR models extract table line items, taxes, and vendor tax IDs</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+              <span>Direct database / ERP API injection with mathematical balance checks</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+              <span>Turnaround time: 1.4 seconds per document with instant notification</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FEATURED AUTOMATION SOLUTIONS -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">Production Pipelines</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          Featured Enterprise Automations
+        </h2>
+        <p class="text-slate-400 text-base">
+          Proven high-scale broadcast & conversational automation engines engineered by VareX Tech Solutions.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Solution 1: WhatsApp & Text Bulk SMS -->
+        <div class="tech-card p-8 flex flex-col justify-between space-y-6 reveal-on-scroll">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs font-mono">
+              <span class="px-2.5 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-400/20">MESSAGING PIPELINE</span>
+              <span class="text-emerald-400 flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> ACTIVE RUNNER</span>
+            </div>
+            <h3 class="font-heading text-2xl font-bold text-white">WhatsApp & Text Bulk SMS Automation</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Automated conversational bots and bulk broadcast runners connecting directly to official Meta WhatsApp Business Cloud APIs and telecom SMS gateways for transactional delivery and customer support.
+            </p>
+            <div class="p-4 rounded-xl bg-black/40 border border-white/5 space-y-1.5 text-xs font-mono text-slate-300">
+              <div>&bull; Official Meta WhatsApp Business API webhook automation</div>
+              <div>&bull; Telecom DLT-compliant instant OTP & transactional bulk SMS</div>
+              <div>&bull; Automated multi-tier conversational triage bot with human handoff</div>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-white/5 flex items-center justify-between text-xs font-mono text-slate-500">
+            <span class="text-amber-400">HIGH CONCURRENCY</span>
+            <span>SUB-SECOND DISPATCH</span>
+          </div>
+        </div>
+
+        <!-- Solution 2: Bulk Email Automation with AWS SES -->
+        <div class="tech-card p-8 flex flex-col justify-between space-y-6 reveal-on-scroll">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs font-mono">
+              <span class="px-2.5 py-1 rounded-full bg-purple-500/10 text-purple-400 border border-purple-400/20">AWS CLOUD AUTOMATION</span>
+              <span class="text-emerald-400 flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> 99.4% DELIVERABILITY</span>
+            </div>
+            <h3 class="font-heading text-2xl font-bold text-white">Bulk Email Automation (AWS SES)</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Industrial-grade cloud email automation built on Amazon Simple Email Service (SES) with automated bounce management, DKIM/SPF domain verification, and high-volume queuing.
+            </p>
+            <div class="p-4 rounded-xl bg-black/40 border border-white/5 space-y-1.5 text-xs font-mono text-slate-300">
+              <div>&bull; Transmits millions of verified emails with dedicated AWS IP pools</div>
+              <div>&bull; Automated SNS webhooks for real-time bounce & complaint suppression</div>
+              <div>&bull; Microservice queue distribution with AWS Lambda & SQS</div>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-white/5 flex items-center justify-between text-xs font-mono text-slate-500">
+            <span class="text-purple-400">AWS SES ARCHITECTURE</span>
+            <span>ZERO BOUNCE DRIFT</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CORE RPA PILLARS -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">RPA Technology Stack</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          How Our Software Bots Operate
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-400/30 flex items-center justify-center text-amber-400">
+            <i data-lucide="file-search" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Intelligent OCR</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            AI-assisted computer vision parses scanned receipts, multi-page PDFs, and handwritten annotations into clean structured JSON.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-[#00D4FF]">
+            <i data-lucide="refresh-cw" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">ERP System Sync</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Automating SAP, Oracle NetSuite, Tally, and custom ERP entry points through direct REST APIs or UI automation where APIs are missing.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-400/30 flex items-center justify-center text-purple-400">
+            <i data-lucide="clock" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">24/7 Unattended Fleet</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Bots run continuously on headless cloud VMs, executing scheduled nightly reconciliations and real-time event triggers.
+          </p>
+        </div>
+
+        <div class="tech-card p-6 space-y-4">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-400/30 flex items-center justify-center text-emerald-400">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-lg">Human-in-the-Loop</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Exception-handling workflows flag ambiguous documents to human reviewers with an approval interface, retraining models continuously.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+      <div class="tech-card p-12 border-amber-500/20 max-w-4xl mx-auto space-y-6">
+        <h2 class="font-heading text-3xl font-bold text-white">
+          Identify Processes Ready for Automation
+        </h2>
+        <p class="text-slate-400 text-sm max-w-xl mx-auto">
+          Contact VareX Tech Solutions in Pune for an automation feasibility study on your enterprise workflows.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="get-a-quote.html" class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-bold text-xs uppercase font-mono shadow-lg">
+            Request RPA Feasibility Audit
+          </a>
+          <a href="contact.html" class="px-6 py-3 rounded-xl bg-slate-900 border border-white/10 text-white font-semibold text-xs uppercase font-mono">
+            Talk to Automation Engineers
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-[#070B14] py-16 px-4 sm:px-6 lg:px-8 text-sm">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+      <div class="lg:col-span-2 space-y-5">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40">
+            <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+              VAREX<span class="text-[#00D4FF]">TECH</span>
+            </span>
+            <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS</span>
+          </div>
+        </a>
+        <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+          VareX Tech Solutions is an advanced technology engineering company based in Pune, India. We architect scalable digital platforms, high-performance cloud infrastructure, intelligent automation systems, and mission-critical custom software.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Navigation</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="index.html" class="hover:text-[#00D4FF]">Home</a></li>
+          <li><a href="about.html" class="hover:text-[#00D4FF]">About Us</a></li>
+          <li><a href="services.html" class="hover:text-[#00D4FF]">All Services</a></li>
+          <li><a href="portfolio.html" class="hover:text-[#00D4FF]">Portfolio</a></li>
+          <li><a href="contact.html" class="hover:text-[#00D4FF]">Contact Us</a></li>
+          <li><a href="get-a-quote.html" class="hover:text-[#00D4FF]">Get a Quote</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Engineering</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="web-development.html" class="hover:text-[#00D4FF]">Web Development</a></li>
+          <li><a href="android-development.html" class="hover:text-[#00D4FF]">Android Development</a></li>
+          <li><a href="cloud.html" class="hover:text-[#00D4FF]">Cloud Solutions</a></li>
+          <li><a href="rpa.html" class="text-amber-400 font-semibold">RPA & Automation</a></li>
+          <li><a href="qa.html" class="hover:text-[#00D4FF]">QA & Software Testing</a></li>
+          <li><a href="custom-software.html" class="hover:text-[#00D4FF]">Custom Software</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Office & Contact</h4>
+        <div class="space-y-3 text-slate-400 text-sm">
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="map-pin" class="w-4 h-4 text-[#00D4FF] mt-1 flex-shrink-0"></i>
+            <span>Pune, Maharashtra, India</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="phone" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="tel:+919511954660" class="hover:text-white">+91 9511954660</a>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="mailto:manager@varextech.com" class="hover:text-white">manager@varextech.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500">
+      <div>&copy; 2026 VareX Tech Solutions. All rights reserved.</div>
+      <div>Pune, Maharashtra, India</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
