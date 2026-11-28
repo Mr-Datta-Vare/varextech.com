@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 
-# Host & Sitemap Location
-Host: https://www.varextech.com
+# Prevent indexing error page
+Disallow: /404.html
+
+# Official Sitemap Location
 Sitemap: https://www.varextech.com/sitemap.xml

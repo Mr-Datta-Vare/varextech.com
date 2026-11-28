@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404: Node Vector Not Found | VareX Tech Solutions</title>
+  
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#070B14">
+
+  <!-- Favicon / Browser Tab Brand Logo -->
+  <link rel="icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="shortcut icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="apple-touch-icon" href="assets/varex-brain-logo.png">
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#070B14] text-slate-200 selection:bg-[#00D4FF] selection:text-[#070B14] min-h-screen cyber-grid font-body flex flex-col justify-between">
+
+  <div class="fixed inset-0 cyber-radial-overlay pointer-events-none z-0"></div>
+
+  <!-- NAVIGATION -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#070B14]/90 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40 group-hover:scale-105 transition-transform">
+          <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+        </div>
+        <div>
+          <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+            VAREX<span class="text-[#00D4FF]">TECH</span>
+          </span>
+          <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS &bull; PUNE</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="get-a-quote.html" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs tracking-wider uppercase font-mono shadow-lg hover:shadow-cyan-500/25 transition-all">
+          Get a Quote
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 404 MAIN CONTAINER -->
+  <main class="flex-1 flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-28 pb-16 relative z-10">
+    <div class="max-w-2xl mx-auto text-center space-y-6 tech-card p-8 sm:p-12 border-cyan-500/30">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-500/30 text-xs font-mono text-red-400">
+        <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+        <span>ERROR 404 &bull; ROUTING ANOMALY</span>
+      </div>
+
+      <h1 class="font-heading text-6xl sm:text-8xl font-extrabold text-white tracking-tight">
+        4<span class="text-[#00D4FF]">0</span>4
+      </h1>
+
+      <h2 class="font-heading text-xl sm:text-2xl font-bold text-white">
+        Requested Node Vector Does Not Exist
+      </h2>
+
+      <p class="text-slate-400 text-xs sm:text-sm max-w-md mx-auto leading-relaxed">
+        The URL path you requested has either been migrated, purged, or severed from our global cluster routing table.
+      </p>
+
+      <div class="pt-4 flex flex-wrap justify-center gap-3 text-xs font-mono">
+        <a href="index.html" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-bold uppercase shadow-lg">
+          Return to Core Hub
+        </a>
+        <a href="services.html" class="px-5 py-2.5 rounded-xl bg-[#0D1424] border border-white/10 text-white hover:border-cyan-400/40 transition-all">
+          Explore Services
+        </a>
+        <a href="contact.html" class="px-5 py-2.5 rounded-xl bg-[#0D1424] border border-white/10 text-white hover:border-cyan-400/40 transition-all">
+          Contact Engineering
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-[#070B14] py-8 px-4 sm:px-6 lg:px-8 text-xs font-mono text-slate-500 text-center">
+    <div>&copy; 2026 VareX Tech Solutions. Pune, Maharashtra, India.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
