@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initSubpageHeroParticles();
   initCardTilt();
   initStatCounters();
+  initTechRadar();
 
   // Page-specific initializers (only fire if target elements exist)
   initThreeJSHero();
@@ -1148,3 +1149,31 @@ function initStatCounters() {
     counters.forEach(runCounter);
   }
 }
+
+/* ==========================================================================
+   18. INTERACTIVE VAREX TECH RADAR TABS
+   ========================================================================== */
+function initTechRadar() {
+  const radarBtns = document.querySelectorAll('.radar-tab-btn');
+  const radarPanels = document.querySelectorAll('.radar-panel');
+  if (!radarBtns.length || !radarPanels.length) return;
+
+  radarBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const targetCategory = btn.getAttribute('data-radar-target');
+      radarBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      radarPanels.forEach(panel => {
+        if (panel.id === `radar-panel-${targetCategory}`) {
+          panel.classList.remove('hidden');
+          panel.classList.add('grid');
+        } else {
+          panel.classList.add('hidden');
+          panel.classList.remove('grid');
+        }
+      });
+    });
+  });
+}
+

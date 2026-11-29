@@ -102,8 +102,28 @@
 
   <div class="fixed inset-0 cyber-radial-overlay pointer-events-none z-0"></div>
 
+  <!-- TOP TELEMETRY STATUS BAR -->
+  <aside aria-label="System telemetry status" class="telemetry-bar py-1.5 px-4 sm:px-6 lg:px-8 relative z-50">
+    <div class="max-w-7xl mx-auto w-full flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <span class="telemetry-node-live">
+          <span class="telemetry-pulse"></span>
+          <span>NODE: PUNE-HQ-01</span>
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="hidden sm:inline text-slate-400">GEO: 18.5204° N, 73.8567° E</span>
+        <span class="hidden md:inline text-slate-600">|</span>
+        <span class="hidden md:inline text-emerald-400 font-semibold">LABS STATUS: FULLY OPERATIONAL</span>
+      </div>
+      <div class="flex items-center gap-4 font-mono text-[10px] text-slate-400">
+        <span class="hidden lg:inline text-slate-400">HIGHWAYS: AWS SES &bull; WHATSAPP CLOUD API &bull; KOTLIN RUNTIMES</span>
+        <span class="text-cyan-400 font-bold tracking-wider">UPTIME: 99.98% SLA</span>
+      </div>
+    </div>
+  </aside>
+
   <!-- NAVIGATION -->
-  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#070B14]/90 backdrop-blur-xl border-b border-white/10">
+  <header id="main-header" class="fixed top-8 left-0 right-0 z-50 transition-all duration-300 bg-[#070B14]/90 backdrop-blur-xl border-b border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3 group">
         <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40 group-hover:scale-105 transition-transform">
@@ -113,22 +133,23 @@
           <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
             VAREX<span class="text-[#00D4FF]">TECH</span>
           </span>
-          <span class="text-[9px] tracking-widest text-[#AAB4C5] font-mono block -mt-1">SOLUTIONS &bull; PUNE</span>
+          <span class="text-[9px] tracking-widest text-[#00D4FF] font-mono block -mt-1">AUTONOMOUS SYSTEMS &bull; PUNE LABS</span>
         </div>
       </a>
 
       <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="about.html" class="nav-link">About Us</a>
-        <a href="services.html" class="nav-link">Services</a>
-        <a href="portfolio.html" class="nav-link">Portfolio</a>
-        <a href="blog.html" class="nav-link active text-[#00D4FF]">Blog</a>
+        <a href="index.html" class="nav-link">Platform</a>
+        <a href="about.html" class="nav-link">About Labs</a>
+        <a href="services.html" class="nav-link">Capabilities</a>
+        <a href="portfolio.html" class="nav-link">Ecosystem</a>
+        <a href="blog.html" class="nav-link active text-[#00D4FF]">Engineering Journal</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
       <div class="hidden lg:flex items-center gap-4">
-        <a href="get-a-quote.html" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs tracking-wider uppercase font-mono shadow-lg hover:shadow-cyan-500/25 transition-all">
-          Get a Quote
+        <a href="get-a-quote.html" class="cyber-command-btn !py-2.5 !px-5 text-xs">
+          <span>Initialize Project</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
         </a>
       </div>
 
@@ -138,7 +159,7 @@
     </div>
   </header>
 
-  <main class="pt-20">
+  <main class="pt-28">
     <!-- HERO SECTION -->
     <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5 relative overflow-hidden">
       <div class="subpage-canvas-container">
