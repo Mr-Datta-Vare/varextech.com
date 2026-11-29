@@ -216,6 +216,10 @@
               <i data-lucide="cpu" class="w-4 h-4 text-[#00D4FF]"></i>
               <div><div class="text-sm font-semibold text-white">Custom Enterprise Systems</div><div class="text-xs text-slate-400">Zero SaaS fee architectures</div></div>
             </a>
+            <a href="college-projects.html" class="dropdown-item">
+              <i data-lucide="cpu" class="w-4 h-4 text-amber-400"></i>
+              <div><div class="text-sm font-semibold text-amber-300">College &amp; IoT Hardware Projects</div><div class="text-xs text-slate-400">ESP32, Arduino, Drones, Robot Cars &amp; Reports</div></div>
+            </a>
             <div class="pt-2 border-t border-white/5 mt-1">
               <a href="services.html" class="block text-center text-xs font-mono text-[#00D4FF] hover:underline py-1">View All Capabilities &rarr;</a>
             </div>
@@ -245,6 +249,7 @@
       <a href="about.html" class="block py-2 text-base font-medium text-slate-300">About Labs</a>
       <a href="services.html" class="block py-2 text-base font-medium text-[#00D4FF]">Capabilities</a>
       <a href="portfolio.html" class="block py-2 text-base font-medium text-slate-300">Ecosystem</a>
+      <a href="college-projects.html" class="block py-2 text-base font-bold text-amber-400">College &amp; IoT Hardware Projects</a>
       <a href="tech-radar.html" class="block py-2 text-base font-medium text-slate-300">Tech Radar</a>
       <a href="blog.html" class="block py-2 text-base font-medium text-slate-300">Engineering Journal</a>
       <a href="contact.html" class="block py-2 text-base font-medium text-slate-300">Contact Us</a>
@@ -293,6 +298,9 @@
           </a>
           <a href="#practice-ai" class="telemetry-pill hover:border-pink-400 hover:text-white transition-colors">
             <i data-lucide="sparkles" class="w-3.5 h-3.5 text-pink-400"></i> Autonomous AI &amp; MCP
+          </a>
+          <a href="#practice-college" class="telemetry-pill hover:border-amber-400 hover:text-white transition-colors">
+            <i data-lucide="cpu" class="w-3.5 h-3.5 text-amber-400"></i> College Projects
           </a>
         </div>
       </div>
@@ -575,7 +583,7 @@
       </div>
 
       <!-- 07: Autonomous AI Agents & Model Context Protocol (MCP) -->
-      <div id="practice-ai" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-on-scroll">
+      <div id="practice-ai" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
         <div class="lg:col-span-6 space-y-6">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/10 border border-pink-400/30 text-xs font-mono text-pink-400">
             <span>PRACTICE 07 &bull; TRENDING AGENTIC ARCHITECTURE</span>
@@ -617,6 +625,53 @@
             <div class="text-xs text-slate-400">
               Stateful tool execution, dynamic context injection, and automated validation swarms.
             </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 08: Engineering College & IoT Hardware Projects -->
+      <div id="practice-college" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-on-scroll">
+        <div class="lg:col-span-6 order-2 lg:order-1">
+          <div class="tech-card p-6 border-amber-500/20 shadow-xl space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span> smart-dustbin-iot.ino</span>
+              <span class="text-amber-400">HARDWARE ASSEMBLED</span>
+            </div>
+            <div class="bg-black/50 p-4 rounded-lg font-mono text-xs text-slate-300 space-y-1">
+              <div class="text-amber-400">// Ultrasonic Trigger &amp; Servo Lid Control</div>
+              <div class="text-cyan-400">#include &lt;ESP32Servo.h&gt;</div>
+              <div class="text-slate-400">Servo lidServo; const int trigPin = 5; const int echoPin = 18;</div>
+              <div class="text-emerald-400">if (distance &lt; 20 &amp;&amp; distance &gt; 0) {</div>
+              <div class="text-slate-400 pl-4">lidServo.write(90); // Open automatic lid</div>
+              <div class="text-slate-400 pl-4">cloudClient.publishTelemetry("bin/status", "OPEN_FILL_LEVEL");</div>
+              <div class="text-emerald-400">}</div>
+            </div>
+            <div class="text-xs text-slate-400">
+              100% working circuit assembly, pinout diagrams, calibrated sensors, and full documentation.
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-6 order-1 lg:order-2 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-400/30 text-xs font-mono text-amber-400">
+            <span>PRACTICE 08 &bull; CAMPUS HARDWARE &amp; IOT LAB</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">
+            College Projects (Hardware, IoT &amp; Software)
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Turnkey final year and diploma college projects for engineering students across Pune. We engineer working Smart Dustbins, Gas Detection Stations, Obstacle Avoiding Cars, Drones, ESP32/Arduino IoT devices, and Full-Stack web/Android apps with IEEE Black Book reports, PPTs, and one-on-one viva preparation.
+          </p>
+          <div class="grid grid-cols-2 gap-4 text-xs font-mono text-slate-300">
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400"></i> Smart Dustbin &amp; Gas Sensors</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400"></i> Drones &amp; Obstacle Robot Cars</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400"></i> Full Black Book &amp; Ready PPT</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-400"></i> 1-on-1 External Viva Training</div>
+          </div>
+          <div class="pt-2">
+            <a href="college-projects.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-amber-500/10 border border-amber-400/40 text-xs font-mono uppercase text-amber-400 hover:bg-amber-500/20 transition-all font-semibold">
+              <span>Explore 40+ College Projects Catalog</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
           </div>
         </div>
       </div>
@@ -742,6 +797,7 @@
           <li><a href="rpa.html" class="hover:text-[#00D4FF]">RPA & Automation</a></li>
           <li><a href="qa.html" class="hover:text-[#00D4FF]">QA & Software Testing</a></li>
           <li><a href="custom-software.html" class="hover:text-[#00D4FF]">Custom Software</a></li>
+          <li><a href="college-projects.html" class="text-amber-400 font-semibold hover:text-white">College &amp; IoT Projects</a></li>
         </ul>
       </div>
 
