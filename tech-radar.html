@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VareX Technology Radar | Architectural Standards, Agentic AI &amp; Cloud Stacks Pune</title>
+  
+  <!-- Canonical & Indexing Directives -->
+  <link rel="canonical" href="https://www.varextech.com/tech-radar.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="VareX Tech Solutions">
+  <meta name="theme-color" content="#070B14">
+
+  <!-- Primary Meta Tags -->
+  <meta name="description" content="Explore the VareX Tech Solutions Technology Radar: our production benchmarks, emerging Agentic AI stacks, MCP protocols, cloud telecom highways, and software architecture standards in Pune, India.">
+  <meta name="keywords" content="Technology Radar Pune, VareX Tech Radar, Autonomous AI Agents, Model Context Protocol MCP, AWS SES Architecture, Kotlin Android Standards, Software Architecture Pune">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VareX Tech Solutions">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://www.varextech.com/tech-radar.html">
+  <meta property="og:title" content="VareX Technology Radar | Architectural Standards &amp; Agentic AI">
+  <meta property="og:description" content="Interactive catalog of languages, protocols, cloud platforms, and Autonomous AI Agent frameworks evaluated and deployed in production by VareX Tech Solutions.">
+  <meta property="og:image" content="https://www.varextech.com/assets/varex-brain-logo.png">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VareX Technology Radar | Architectural Standards &amp; Agentic AI">
+  <meta name="twitter:description" content="Discover our production benchmarks: Autonomous AI Agents, MCP Servers, AWS SES, Kotlin, and distributed systems.">
+  <meta name="twitter:image" content="https://www.varextech.com/assets/varex-brain-logo.png">
+
+  <!-- Favicon / Browser Tab Brand Logo -->
+  <link rel="icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="shortcut icon" type="image/png" href="assets/varex-brain-logo.png">
+  <link rel="apple-touch-icon" href="assets/varex-brain-logo.png">
+
+  <!-- Schema.org JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://www.varextech.com/tech-radar.html#techradar",
+        "headline": "VareX Tech Solutions Technology Radar & Engineering Architecture",
+        "url": "https://www.varextech.com/tech-radar.html",
+        "description": "Comprehensive engineering assessment of software frameworks, Autonomous AI Agent architectures, MCP protocol servers, and telecom cloud infrastructure.",
+        "author": {
+          "@type": "Person",
+          "name": "Dattatray Vare",
+          "jobTitle": "Lead Systems Architect & Founder",
+          "url": "https://www.varextech.com/about.html"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "VareX Tech Solutions",
+          "url": "https://www.varextech.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.varextech.com/assets/varex-brain-logo.png"
+          }
+        },
+        "datePublished": "2026-11-29",
+        "dateModified": "2026-11-29"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.varextech.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Technology Radar",
+            "item": "https://www.varextech.com/tech-radar.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- GSAP Core & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#070B14] text-slate-200 selection:bg-[#00D4FF] selection:text-[#070B14] min-h-screen cyber-grid font-body">
+
+  <div class="fixed inset-0 cyber-radial-overlay pointer-events-none z-0"></div>
+
+  <!-- TOP TELEMETRY STATUS BAR -->
+  <aside aria-label="System telemetry status" class="telemetry-bar py-1.5 px-4 sm:px-6 lg:px-8 relative z-50">
+    <div class="max-w-7xl mx-auto w-full flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <span class="telemetry-node-live">
+          <span class="telemetry-pulse"></span>
+          <span>NODE: PUNE-HQ-01</span>
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="hidden sm:inline text-slate-400">GEO: 18.5204° N, 73.8567° E</span>
+        <span class="hidden md:inline text-slate-600">|</span>
+        <span class="hidden md:inline text-emerald-400 font-semibold">RADAR STATUS: ACTIVE BENCHMARKS</span>
+      </div>
+      <div class="flex items-center gap-4 font-mono text-[10px] text-slate-400">
+        <span class="hidden lg:inline text-slate-400">TRACKING: AGENTIC AI &bull; MCP SERVERS &bull; AWS SES &bull; KOTLIN</span>
+        <span class="text-cyan-400 font-bold tracking-wider">UPTIME: 99.98% SLA</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- NAVIGATION -->
+  <header id="main-header" class="fixed top-8 left-0 right-0 z-50 transition-all duration-300 bg-[#070B14]/90 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40 group-hover:scale-105 transition-transform">
+          <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+        </div>
+        <div>
+          <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+            VAREX<span class="text-[#00D4FF]">TECH</span>
+          </span>
+          <span class="text-[9px] tracking-widest text-[#00D4FF] font-mono block -mt-1">AUTONOMOUS SYSTEMS &bull; PUNE LABS</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="index.html" class="nav-link">Platform</a>
+        <a href="about.html" class="nav-link">About Labs</a>
+        
+        <div class="dropdown-parent">
+          <a href="services.html" class="nav-link flex items-center gap-1 py-2">
+            Capabilities
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400"></i>
+          </a>
+          <div class="dropdown-menu">
+            <div class="px-3 py-2 text-[10px] font-mono tracking-widest text-slate-500 uppercase border-b border-white/5 mb-1">
+              Engineering Disciplines
+            </div>
+            <a href="ai-automation.html" class="dropdown-item">
+              <i data-lucide="bot" class="w-4 h-4 text-purple-400"></i>
+              <div><div class="text-sm font-semibold text-white">Autonomous AI Agents &amp; MCP</div><div class="text-xs text-slate-400">Multi-agent swarms &amp; tool orchestration</div></div>
+            </a>
+            <a href="web-development.html" class="dropdown-item">
+              <i data-lucide="globe" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Distributed Web Platforms</div><div class="text-xs text-slate-400">High-concurrency microservices &amp; Next.js</div></div>
+            </a>
+            <a href="android-development.html" class="dropdown-item">
+              <i data-lucide="smartphone" class="w-4 h-4 text-emerald-400"></i>
+              <div><div class="text-sm font-semibold text-white">Native Android Architecture</div><div class="text-xs text-slate-400">Kotlin, Room DB &amp; background daemons</div></div>
+            </a>
+            <a href="cloud.html" class="dropdown-item">
+              <i data-lucide="cloud" class="w-4 h-4 text-purple-400"></i>
+              <div><div class="text-sm font-semibold text-white">Cloud Infrastructure &amp; DevOps</div><div class="text-xs text-slate-400">AWS / GCP &amp; Kubernetes auto-scaling</div></div>
+            </a>
+            <a href="bulk-email-services.html" class="dropdown-item">
+              <i data-lucide="mail" class="w-4 h-4 text-cyan-400"></i>
+              <div><div class="text-sm font-semibold text-white">AWS SES High-Volume Telecom</div><div class="text-xs text-slate-400">100K/hr delivery &amp; cryptographic auth</div></div>
+            </a>
+            <a href="whatsapp-business-api.html" class="dropdown-item">
+              <i data-lucide="message-square" class="w-4 h-4 text-emerald-400"></i>
+              <div><div class="text-sm font-semibold text-white">Meta WhatsApp Cloud API</div><div class="text-xs text-slate-400">Interactive bots &amp; webhook pipelines</div></div>
+            </a>
+            <a href="rpa.html" class="dropdown-item">
+              <i data-lucide="cpu" class="w-4 h-4 text-amber-400"></i>
+              <div><div class="text-sm font-semibold text-white">Robotic Process Automation</div><div class="text-xs text-slate-400">Intelligent OCR &amp; ERP sync bots</div></div>
+            </a>
+            <a href="custom-software.html" class="dropdown-item">
+              <i data-lucide="database" class="w-4 h-4 text-[#00D4FF]"></i>
+              <div><div class="text-sm font-semibold text-white">Custom Enterprise Systems</div><div class="text-xs text-slate-400">Zero SaaS fee bespoke software</div></div>
+            </a>
+            <div class="pt-2 border-t border-white/5 mt-1">
+              <a href="services.html" class="block text-center text-xs font-mono text-[#00D4FF] hover:underline py-1">View All Capabilities &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="portfolio.html" class="nav-link">Ecosystem</a>
+        <a href="tech-radar.html" class="nav-link active text-[#00D4FF]">Tech Radar</a>
+        <a href="blog.html" class="nav-link">Engineering Journal</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="get-a-quote.html" class="cyber-command-btn !py-2.5 !px-5 text-xs">
+          <span>Initialize Project</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#070B14]/98 backdrop-blur-2xl border-b border-white/10 px-6 py-6 space-y-4">
+      <a href="index.html" class="block py-2 text-base font-medium text-slate-300">Platform</a>
+      <a href="about.html" class="block py-2 text-base font-medium text-slate-300">About Labs</a>
+      <a href="services.html" class="block py-2 text-base font-medium text-slate-300">Capabilities</a>
+      <a href="portfolio.html" class="block py-2 text-base font-medium text-slate-300">Ecosystem</a>
+      <a href="tech-radar.html" class="block py-2 text-base font-medium text-[#00D4FF]">Tech Radar</a>
+      <a href="blog.html" class="block py-2 text-base font-medium text-slate-300">Engineering Journal</a>
+      <a href="contact.html" class="block py-2 text-base font-medium text-slate-300">Contact Us</a>
+      <a href="get-a-quote.html" class="block w-full py-3 text-center rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs uppercase font-mono mt-4">Initialize Project</a>
+    </div>
+  </header>
+
+  <main class="pt-28">
+    <!-- 1. CINEMATIC HERO SECTION -->
+    <section class="relative py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5 overflow-hidden">
+      <div class="subpage-canvas-container">
+        <canvas class="subpage-bg-canvas"></canvas>
+      </div>
+      <div class="hero-scanline"></div>
+
+      <div class="relative z-10 text-center max-w-4xl mx-auto space-y-6 reveal-on-scroll">
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-xs font-mono text-[#00D4FF]">
+          <i data-lucide="radar" class="w-4 h-4 animate-spin" style="animation-duration: 8s;"></i>
+          <span>VAREX ARCHITECTURAL RADAR &bull; EDITION 2026.11</span>
+        </div>
+
+        <h1 class="font-heading text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          The VareX <span class="text-shimmer">Technology Radar</span>
+        </h1>
+        
+        <p class="text-slate-400 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
+          An interactive engineering taxonomy of production-grade tools, autonomous agent architectures, cloud highways, and protocols evaluated, stress-tested, and actively deployed across our Pune engineering lab.
+        </p>
+
+        <!-- Radar Ring Legend -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 max-w-3xl mx-auto text-left font-mono text-xs">
+          <div class="p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
+            <div class="text-emerald-400 font-bold mb-1 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span> ADOPT
+            </div>
+            <p class="text-[11px] text-slate-400 leading-normal">Strongly recommended for production. High confidence.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-blue-500/10 border border-blue-500/30">
+            <div class="text-blue-400 font-bold mb-1 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-blue-400"></span> TRIAL
+            </div>
+            <p class="text-[11px] text-slate-400 leading-normal">Validated on active enterprise builds. Ready for pilot projects.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/30">
+            <div class="text-amber-400 font-bold mb-1 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span> ASSESS
+            </div>
+            <p class="text-[11px] text-slate-400 leading-normal">Active R&amp;D investigation. Promising emerging tech.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-red-500/10 border border-red-500/30">
+            <div class="text-red-400 font-bold mb-1 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-red-400"></span> HOLD
+            </div>
+            <p class="text-[11px] text-slate-400 leading-normal">Deprecated / high maintenance risk. Avoid for new architectures.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. ANTIGRAVITY-INSPIRED SPECIAL HIGHLIGHT: AGENTIC AI & MCP (HIGH ATTRACTION SERVICE) -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="tech-card p-8 sm:p-12 border-2 border-purple-500/40 relative overflow-hidden bg-gradient-to-r from-purple-950/40 via-[#0D1424] to-cyan-950/40">
+        <div class="absolute -right-20 -top-20 w-80 h-80 bg-purple-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+          <div class="lg:col-span-8 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 border border-purple-400/30 text-xs font-mono">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+              <span>NEXT-GEN TRENDING PRACTICE // PUNE LABS</span>
+            </div>
+            <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+              Autonomous AI Agents &amp; <span class="text-shimmer">Model Context Protocol (MCP)</span>
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Inspired by cutting-edge developer architectures like <strong>Antigravity</strong>, VareX Tech Solutions engineers autonomous multi-agent swarms, customized <strong>Model Context Protocol (MCP) servers</strong>, intelligent function-calling daemons, and enterprise vector knowledge bases. We turn passive LLMs into active software collaborators that write code, query databases, automate complex multi-step workflows, and resolve client inquiries 24/7.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-purple-500/20 text-purple-300 border border-purple-400/30">Multi-Agent Swarms</span>
+              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-cyan-500/20 text-[#00D4FF] border border-cyan-400/30">MCP Tool Servers</span>
+              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">Enterprise Vector RAG</span>
+              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-blue-500/20 text-blue-300 border border-blue-400/30">Telephony Voice AI</span>
+            </div>
+          </div>
+          <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-center">
+            <a href="ai-automation.html" class="cyber-command-btn !py-3 text-center">
+              <i data-lucide="bot" class="w-4 h-4"></i>
+              <span>Explore AI Capabilities</span>
+            </a>
+            <a href="get-a-quote.html" class="cyber-command-btn-outline !py-3 text-center">
+              <span>Commission an AI Agent</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE RADAR DIRECTORY & SEARCH CONTROLS -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      
+      <!-- Filter Bar -->
+      <div class="space-y-6 mb-12">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-white">Production Radar Catalog</h2>
+            <p class="text-slate-400 text-xs sm:text-sm">Filter technologies by quadrant or maturity ring:</p>
+          </div>
+          
+          <!-- Live Search Input -->
+          <div class="relative w-full md:w-72">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input type="text" id="radar-search" placeholder="Filter e.g. Kotlin, MCP, AWS..." class="w-full pl-10 pr-4 py-2.5 bg-[#0D1424] border border-white/10 rounded-xl text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-[#00D4FF] transition-all">
+          </div>
+        </div>
+
+        <!-- Quadrant Filters -->
+        <div class="flex flex-wrap items-center gap-2 font-mono text-xs">
+          <span class="text-slate-500 text-[11px] mr-1 uppercase">Quadrant:</span>
+          <button class="filter-quadrant-btn active px-3 py-1.5 rounded-lg bg-[#00D4FF]/20 text-[#00D4FF] border border-[#00D4FF]/40 font-semibold" data-quadrant="all">
+            All Quadrants
+          </button>
+          <button class="filter-quadrant-btn px-3 py-1.5 rounded-lg bg-[#0D1424] text-slate-400 border border-white/10 hover:text-white" data-quadrant="ai-agents">
+            Agentic AI &amp; LLMs
+          </button>
+          <button class="filter-quadrant-btn px-3 py-1.5 rounded-lg bg-[#0D1424] text-slate-400 border border-white/10 hover:text-white" data-quadrant="languages">
+            Languages &amp; Runtimes
+          </button>
+          <button class="filter-quadrant-btn px-3 py-1.5 rounded-lg bg-[#0D1424] text-slate-400 border border-white/10 hover:text-white" data-quadrant="telecom">
+            Cloud, DevOps &amp; Telecom
+          </button>
+          <button class="filter-quadrant-btn px-3 py-1.5 rounded-lg bg-[#0D1424] text-slate-400 border border-white/10 hover:text-white" data-quadrant="persistence">
+            Data Persistence
+          </button>
+        </div>
+
+        <!-- Ring Filters -->
+        <div class="flex flex-wrap items-center gap-2 font-mono text-xs">
+          <span class="text-slate-500 text-[11px] mr-1 uppercase">Ring Status:</span>
+          <button class="filter-ring-btn active px-3 py-1 rounded-md bg-white/10 text-white border border-white/20 font-semibold" data-ring="all">
+            All Rings
+          </button>
+          <button class="filter-ring-btn px-3 py-1 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/30" data-ring="adopt">
+            Adopt (14)
+          </button>
+          <button class="filter-ring-btn px-3 py-1 rounded-md bg-blue-500/10 text-blue-400 border border-blue-500/30" data-ring="trial">
+            Trial (8)
+          </button>
+          <button class="filter-ring-btn px-3 py-1 rounded-md bg-amber-500/10 text-amber-400 border border-amber-500/30" data-ring="assess">
+            Assess (5)
+          </button>
+          <button class="filter-ring-btn px-3 py-1 rounded-md bg-red-500/10 text-red-400 border border-red-500/30" data-ring="hold">
+            Hold (4)
+          </button>
+        </div>
+      </div>
+
+      <!-- RADAR ITEMS GRID -->
+      <div id="radar-items-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Item: Model Context Protocol (MCP) -->
+        <div class="radar-card tech-card p-6 border-purple-500/30 space-y-3" data-quadrant="ai-agents" data-ring="adopt" data-name="model context protocol mcp servers">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-purple-400">Agentic AI &amp; Tools</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Model Context Protocol (MCP)</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Universal standard connecting AI models directly to private company databases, file systems, internal APIs, and terminal execution sandboxes without bespoke connector spaghetti.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-purple-300">VareX Use:</strong> Enterprise DB integration &amp; Autonomous tool servers.
+          </div>
+        </div>
+
+        <!-- Item: Autonomous Multi-Agent Swarms -->
+        <div class="radar-card tech-card p-6 border-purple-500/30 space-y-3" data-quadrant="ai-agents" data-ring="adopt" data-name="autonomous multi-agent swarms coordinator workers">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-purple-400">Agentic AI &amp; Swarms</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Multi-Agent Swarm Architectures</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Coordinated hierarchies where specialist AI subagents (researchers, coders, verifiers, monitors) collaborate over a shared memory message board to resolve complex enterprise objectives.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-purple-300">VareX Use:</strong> Automated code generation, software regression &amp; data extraction.
+          </div>
+        </div>
+
+        <!-- Item: Enterprise Vector RAG (pgvector / Pinecone) -->
+        <div class="radar-card tech-card p-6 border-purple-500/30 space-y-3" data-quadrant="ai-agents" data-ring="adopt" data-name="enterprise vector rag pgvector pinecone embeddings">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-purple-400">Agentic AI &amp; Search</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Enterprise Vector RAG (pgvector)</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Semantic similarity indexing inside PostgreSQL with pgvector embeddings, eliminating LLM hallucination and enabling instant document retrieval across millions of corporate records.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-purple-300">VareX Use:</strong> Internal knowledge assistants &amp; contract analysis.
+          </div>
+        </div>
+
+        <!-- Item: Amazon SES High-Volume Telecom -->
+        <div class="radar-card tech-card p-6 border-cyan-500/30 space-y-3" data-quadrant="telecom" data-ring="adopt" data-name="amazon aws ses bulk email transactional smtp">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-cyan-400">Telecom Highway</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">AWS Simple Email Service (SES)</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            High-throughput transactional and bulk email infrastructure delivering 100K+/hr messages at $0.10 per 1,000 with dedicated IP warm-up and 100% DKIM/SPF/DMARC compliance.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-cyan-300">VareX Use:</strong> Core telecom pipeline in VareX Connect.
+          </div>
+        </div>
+
+        <!-- Item: Meta WhatsApp Cloud API -->
+        <div class="radar-card tech-card p-6 border-emerald-500/30 space-y-3" data-quadrant="telecom" data-ring="adopt" data-name="meta whatsapp cloud api webhooks bot automation">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-emerald-400">Messaging Highway</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Meta WhatsApp Cloud API</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Official serverless WhatsApp webhook pipeline facilitating instant reservation bookings, automated catalog ordering, and interactive customer inquiry flows with 99.98% delivery SLA.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-emerald-300">VareX Use:</strong> Hotel Kalamjai &amp; AdsVibe real-time pipelines.
+          </div>
+        </div>
+
+        <!-- Item: Kotlin & Android Jetpack -->
+        <div class="radar-card tech-card p-6 border-emerald-500/30 space-y-3" data-quadrant="languages" data-ring="adopt" data-name="kotlin android jetpack compose coroutines mobile">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-emerald-400">Native Mobile OS</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Kotlin &amp; Jetpack Architecture</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Modern Android foundation utilizing Coroutines, StateFlow, Room SQLite caching, and Jetpack Compose to deliver 60 FPS mobile apps with true offline-first durability.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-emerald-300">VareX Use:</strong> Sahyadri Hub (10K+ installs) &amp; AdsVibe Play Store app.
+          </div>
+        </div>
+
+        <!-- Item: Next.js 14 SSR -->
+        <div class="radar-card tech-card p-6 border-blue-500/30 space-y-3" data-quadrant="languages" data-ring="adopt" data-name="next.js react ssr edge typescript web platform">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-blue-400">Web Platforms</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Next.js 14 &amp; React Server Components</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Hybrid SSR/SSG web framework with Edge runtime caching, zero-layout-shift UI rendering, sub-100ms API routes, and extreme organic search engine accessibility.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-blue-300">VareX Use:</strong> Enterprise dashboards &amp; commercial web apps.
+          </div>
+        </div>
+
+        <!-- Item: PostgreSQL 16 & ACID Relational -->
+        <div class="radar-card tech-card p-6 border-cyan-500/30 space-y-3" data-quadrant="persistence" data-ring="adopt" data-name="postgresql acid relational pgvector database">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-cyan-400">Data Persistence</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">PostgreSQL 16</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Rock-solid ACID relational persistence engine with native JSONB document storage, connection pooling, and pgvector extension for high-performance enterprise datasets.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-cyan-300">VareX Use:</strong> Primary transactional core for custom CRM &amp; telecom engines.
+          </div>
+        </div>
+
+        <!-- Item: Redis In-Memory Cache -->
+        <div class="radar-card tech-card p-6 border-red-500/30 space-y-3" data-quadrant="persistence" data-ring="adopt" data-name="redis in-memory cache pubsub rate limit queue">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-red-400">In-Memory Engine</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Redis In-Memory</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Sub-millisecond data cache, distributed locking daemon, WebSocket pub/sub highway, and API rate-limiting token bucket for high-concurrency microservices.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-red-300">VareX Use:</strong> Token session caching &amp; OTP rate-limiting queues.
+          </div>
+        </div>
+
+        <!-- Item: UiPath Studio RPA -->
+        <div class="radar-card tech-card p-6 border-amber-500/30 space-y-3" data-quadrant="ai-agents" data-ring="adopt" data-name="uipath rpa robotic process automation bot ocr">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-amber-400">Robotic Automation</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">UiPath RPA &amp; Computer Vision</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Enterprise robotic process automation platform automating ERP entry, invoice reconciliation, tax portal scraping, and legacy software synchronization.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-amber-300">VareX Use:</strong> Accounting and manufacturing workflow bots.
+          </div>
+        </div>
+
+        <!-- Item: Docker & Kubernetes -->
+        <div class="radar-card tech-card p-6 border-blue-500/30 space-y-3" data-quadrant="telecom" data-ring="adopt" data-name="docker kubernetes k8s containers devops cloud">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-bold">ADOPT</span>
+            <span class="text-[11px] font-mono text-blue-400">Containers &amp; Cloud</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Docker &amp; Kubernetes (K8s)</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Standard containerization packaging and cloud-native auto-scaling orchestration ensuring zero-downtime rolling deployments and isolated environment reproducibility.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-blue-300">VareX Use:</strong> Core microservice container standard.
+          </div>
+        </div>
+
+        <!-- Item: Go (Golang) Microservices -->
+        <div class="radar-card tech-card p-6 border-cyan-500/30 space-y-3" data-quadrant="languages" data-ring="trial" data-name="go golang microservices concurrency low latency">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-500/20 text-blue-400 border border-blue-500/30 font-bold">TRIAL</span>
+            <span class="text-[11px] font-mono text-cyan-400">High-Concurrency</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Go (Golang) Microservices</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Lightweight compiled language with goroutines for building ultra-fast networking proxies, high-throughput message brokers, and low-latency packet routing daemons.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-cyan-300">VareX Trial:</strong> High-throughput telecom webhook multiplexers.
+          </div>
+        </div>
+
+        <!-- Item: LangGraph & ReAct Loops -->
+        <div class="radar-card tech-card p-6 border-purple-500/30 space-y-3" data-quadrant="ai-agents" data-ring="trial" data-name="langgraph react loop autonomous agent memory state">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-500/20 text-blue-400 border border-blue-500/30 font-bold">TRIAL</span>
+            <span class="text-[11px] font-mono text-purple-400">Agent Graph Execution</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">LangGraph &amp; State Machines</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Cyclic computation graphs that allow autonomous LLM agents to maintain persistent conversational memory, backtrack on failures, and execute multi-step self-correcting logic.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-purple-300">VareX Trial:</strong> Autonomous bug-fixing &amp; document auditing bots.
+          </div>
+        </div>
+
+        <!-- Item: Telephony Voice AI Daemons -->
+        <div class="radar-card tech-card p-6 border-emerald-500/30 space-y-3" data-quadrant="ai-agents" data-ring="trial" data-name="telephony voice ai android call detect audio whisper">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-500/20 text-blue-400 border border-blue-500/30 font-bold">TRIAL</span>
+            <span class="text-[11px] font-mono text-emerald-400">Voice Telephony</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Telephony Voice AI Daemons</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Real-time audio processing integrating Whisper speech-to-text, fast LLM response generation, and sub-second voice synthesis for automated inbound customer support lines.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-emerald-300">VareX Trial:</strong> Integrated with AdsVibe Android incoming call pipeline.
+          </div>
+        </div>
+
+        <!-- Item: Generative UI & Adaptive Canvases -->
+        <div class="radar-card tech-card p-6 border-purple-500/30 space-y-3" data-quadrant="ai-agents" data-ring="assess" data-name="generative ui adaptive canvas dynamic widgets html ai">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-500/20 text-amber-400 border border-amber-500/30 font-bold">ASSESS</span>
+            <span class="text-[11px] font-mono text-purple-400">Dynamic Interfaces</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white">Generative UI &amp; Dynamic Canvases</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Streaming UI components rendered on-the-fly by AI agents, allowing enterprise users to view custom charts, calculators, and workflows generated dynamically per request.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-purple-300">VareX Assess:</strong> Dynamic real-time reporting in custom CRMs.
+          </div>
+        </div>
+
+        <!-- Item: Hold - WordPress / PHP Spaghetti -->
+        <div class="radar-card tech-card p-6 border-red-500/30 space-y-3 opacity-60 hover:opacity-100 transition-opacity" data-quadrant="languages" data-ring="hold" data-name="wordpress php plugins templates slow bloated legacy">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-red-500/20 text-red-400 border border-red-500/30 font-bold">HOLD</span>
+            <span class="text-[11px] font-mono text-red-400">Deprecated Architecture</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white line-through decoration-red-500">WordPress &amp; Bloated Plugins</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Monolithic CMS prone to high security vulnerabilities, database bloat, plugin conflicts, and poor Core Web Vitals. Replaced by modern clean Next.js SSR architecture.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-red-400">Recommendation:</strong> Migrate to Next.js / Headless API.
+          </div>
+        </div>
+
+        <!-- Item: Hold - Shared Web Hosting -->
+        <div class="radar-card tech-card p-6 border-red-500/30 space-y-3 opacity-60 hover:opacity-100 transition-opacity" data-quadrant="telecom" data-ring="hold" data-name="shared web hosting cpanel slow crashes downtime">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-red-500/20 text-red-400 border border-red-500/30 font-bold">HOLD</span>
+            <span class="text-[11px] font-mono text-red-400">Infrastructure Risk</span>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white line-through decoration-red-500">Low-Cost Shared cPanel Hosting</h3>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Multi-tenant servers with noisy neighbor CPU throttling, blacklisted shared IP pools, and unpredictable downtimes during traffic spikes.
+          </p>
+          <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
+            <strong class="text-red-400">Recommendation:</strong> Dedicated AWS Cloud &amp; Cloudflare CDN.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. CALL TO ACTION & ARCHITECTURAL CONSULTATION -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/5">
+      <div class="tech-card p-10 lg:p-16 relative overflow-hidden border-[#00D4FF]/30 bg-gradient-to-b from-[#0D1424] to-[#070B14] text-center space-y-6">
+        <span class="tech-badge">Advisory &amp; R&amp;D Partnerships</span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+          Benchmark Your Tech Stack With <br>
+          <span class="text-shimmer">VareX Lead Architects</span>
+        </h2>
+        <p class="text-slate-400 text-base max-w-2xl mx-auto leading-relaxed">
+          Planning to build an Autonomous AI Agent pipeline, deploy AWS SES telecom at scale, or migrate legacy systems to Kotlin &amp; Next.js? Our Pune engineering leads provide full architectural roadmaps.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+          <a href="get-a-quote.html" class="cyber-command-btn">
+            <i data-lucide="terminal" class="w-4 h-4"></i>
+            <span>Request Architectural Audit</span>
+          </a>
+          <a href="contact.html" class="cyber-command-btn-outline">
+            <i data-lucide="phone" class="w-4 h-4 text-[#00D4FF]"></i>
+            <span>Consult Our Pune Engineering Lab</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONSISTENT FOOTER -->
+  <footer class="border-t border-white/10 bg-[#070B14] py-16 px-4 sm:px-6 lg:px-8 text-sm">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+      
+      <div class="lg:col-span-2 space-y-5">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#0D1424] flex items-center justify-center p-1.5 shadow-lg border border-[#00D4FF]/40">
+            <img src="assets/varex-brain-logo.png" alt="VareX Tech Logo" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <span class="font-heading text-xl font-bold tracking-wider text-white flex items-center gap-1">
+              VAREX<span class="text-[#00D4FF]">TECH</span>
+            </span>
+            <span class="text-[9px] tracking-widest text-[#00D4FF] font-mono block -mt-1">AUTONOMOUS SYSTEMS &bull; PUNE LABS</span>
+          </div>
+        </a>
+        <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+          VareX Tech Solutions is a deep-tech software engineering laboratory based in Pune, India. We engineer autonomous AI agent systems, high-throughput telecom pipelines, native Android architectures, and mission-critical enterprise platforms.
+        </p>
+        <div class="flex items-center gap-2 text-xs font-mono text-emerald-400">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 pulsing-dot"></span>
+          <span>Pune HQ &bull; Global Engineering Delivery</span>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Navigation</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="index.html" class="hover:text-[#00D4FF] transition-colors">Platform</a></li>
+          <li><a href="about.html" class="hover:text-[#00D4FF] transition-colors">About Labs</a></li>
+          <li><a href="services.html" class="hover:text-[#00D4FF] transition-colors">Capabilities</a></li>
+          <li><a href="portfolio.html" class="hover:text-[#00D4FF] transition-colors">Ecosystem</a></li>
+          <li><a href="tech-radar.html" class="text-[#00D4FF] font-semibold">Technology Radar</a></li>
+          <li><a href="blog.html" class="hover:text-[#00D4FF] transition-colors">Engineering Journal</a></li>
+          <li><a href="contact.html" class="hover:text-[#00D4FF] transition-colors">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Specialized Practices</h4>
+        <ul class="space-y-2.5 text-slate-400 text-sm">
+          <li><a href="ai-automation.html" class="hover:text-purple-400 transition-colors">Autonomous AI &amp; MCP</a></li>
+          <li><a href="web-development.html" class="hover:text-[#00D4FF] transition-colors">Distributed Web</a></li>
+          <li><a href="android-development.html" class="hover:text-emerald-400 transition-colors">Native Android OS</a></li>
+          <li><a href="bulk-email-services.html" class="hover:text-cyan-400 transition-colors">AWS SES High-Volume</a></li>
+          <li><a href="whatsapp-business-api.html" class="hover:text-emerald-400 transition-colors">WhatsApp Cloud API</a></li>
+          <li><a href="custom-software.html" class="hover:text-purple-400 transition-colors">Custom Enterprise ERP</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h4 class="font-mono text-xs uppercase tracking-wider text-white font-semibold">Direct Point of Contact</h4>
+        <div class="space-y-3 text-slate-400 text-sm">
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="map-pin" class="w-4 h-4 text-[#00D4FF] mt-1 flex-shrink-0"></i>
+            <span>Pune, Maharashtra, India (18.5204° N, 73.8567° E)</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="phone" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="tel:+919511954660" class="hover:text-white font-mono">+91 9511954660</a>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-[#00D4FF] flex-shrink-0"></i>
+            <a href="mailto:manager@varextech.com" class="hover:text-white font-mono">manager@varextech.com</a>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+            <a href="https://wa.me/919511954660" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-300 font-mono">WhatsApp Hotline</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500">
+      <div>&copy; 2026 VareX Tech Solutions. All rights reserved. Registered in Pune, India.</div>
+      <div>Autonomous Systems &bull; Mission-Critical Cloud</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <!-- Inline script for Tech Radar Page Search & Filters -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('radar-search');
+      const quadrantBtns = document.querySelectorAll('.filter-quadrant-btn');
+      const ringBtns = document.querySelectorAll('.filter-ring-btn');
+      const radarCards = document.querySelectorAll('.radar-card');
+
+      let currentQuadrant = 'all';
+      let currentRing = 'all';
+      let searchQuery = '';
+
+      function filterRadar() {
+        radarCards.forEach(card => {
+          const cardQuadrant = card.getAttribute('data-quadrant');
+          const cardRing = card.getAttribute('data-ring');
+          const cardName = card.getAttribute('data-name') || '';
+
+          const matchQuadrant = (currentQuadrant === 'all' || cardQuadrant === currentQuadrant);
+          const matchRing = (currentRing === 'all' || cardRing === currentRing);
+          const matchSearch = (!searchQuery || cardName.toLowerCase().includes(searchQuery.toLowerCase()));
+
+          if (matchQuadrant && matchRing && matchSearch) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      }
+
+      quadrantBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          quadrantBtns.forEach(b => {
+            b.classList.remove('active', 'bg-[#00D4FF]/20', 'text-[#00D4FF]', 'border-[#00D4FF]/40', 'font-semibold');
+            b.classList.add('bg-[#0D1424]', 'text-slate-400', 'border-white/10');
+          });
+          btn.classList.add('active', 'bg-[#00D4FF]/20', 'text-[#00D4FF]', 'border-[#00D4FF]/40', 'font-semibold');
+          btn.classList.remove('bg-[#0D1424]', 'text-slate-400', 'border-white/10');
+          currentQuadrant = btn.getAttribute('data-quadrant');
+          filterRadar();
+        });
+      });
+
+      ringBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          ringBtns.forEach(b => b.classList.remove('active', 'font-semibold', 'bg-white/20'));
+          btn.classList.add('active', 'font-semibold', 'bg-white/20');
+          currentRing = btn.getAttribute('data-ring');
+          filterRadar();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          searchQuery = e.target.value.trim();
+          filterRadar();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

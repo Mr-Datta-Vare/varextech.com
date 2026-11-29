@@ -223,7 +223,7 @@
         </div>
 
         <a href="portfolio.html" class="nav-link">Ecosystem</a>
-        <a href="index.html#tech-radar" class="nav-link">Tech Radar</a>
+        <a href="tech-radar.html" class="nav-link">Tech Radar</a>
         <a href="blog.html" class="nav-link">Engineering Journal</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
@@ -245,6 +245,7 @@
       <a href="about.html" class="block py-2 text-base font-medium text-slate-300">About Labs</a>
       <a href="services.html" class="block py-2 text-base font-medium text-[#00D4FF]">Capabilities</a>
       <a href="portfolio.html" class="block py-2 text-base font-medium text-slate-300">Ecosystem</a>
+      <a href="tech-radar.html" class="block py-2 text-base font-medium text-slate-300">Tech Radar</a>
       <a href="blog.html" class="block py-2 text-base font-medium text-slate-300">Engineering Journal</a>
       <a href="contact.html" class="block py-2 text-base font-medium text-slate-300">Contact Us</a>
       <a href="get-a-quote.html" class="block w-full py-3 text-center rounded-xl bg-gradient-to-r from-[#00D4FF] to-[#2563EB] text-black font-semibold text-xs uppercase font-mono mt-4">Initialize Project</a>
@@ -289,6 +290,9 @@
           </a>
           <a href="#practice-custom" class="telemetry-pill hover:border-cyan-400 hover:text-white transition-colors">
             <i data-lucide="cpu" class="w-3.5 h-3.5 text-cyan-400"></i> Custom Software
+          </a>
+          <a href="#practice-ai" class="telemetry-pill hover:border-pink-400 hover:text-white transition-colors">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-pink-400"></i> Autonomous AI &amp; MCP
           </a>
         </div>
       </div>
@@ -525,7 +529,7 @@
       </div>
 
       <!-- 06: Custom Software Development -->
-      <div id="practice-custom" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-on-scroll">
+      <div id="practice-custom" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-b border-white/5 pb-20 reveal-on-scroll">
         <div class="lg:col-span-6 order-2 lg:order-1">
           <div class="tech-card p-6 border-cyan-500/20 shadow-xl space-y-4">
             <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
@@ -566,6 +570,53 @@
               <span>View Custom Software Page &amp; Architecture</span>
               <i data-lucide="arrow-right" class="w-4 h-4"></i>
             </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 07: Autonomous AI Agents & Model Context Protocol (MCP) -->
+      <div id="practice-ai" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-on-scroll">
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/10 border border-pink-400/30 text-xs font-mono text-pink-400">
+            <span>PRACTICE 07 &bull; TRENDING AGENTIC ARCHITECTURE</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">
+            Autonomous AI Agents &amp; Model Context Protocol (MCP)
+          </h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Deploy production multi-agent swarms, custom Model Context Protocol (MCP) servers, enterprise semantic vector RAG with PostgreSQL pgvector, and automated telephony voice AI daemons. We turn static LLMs into proactive, stateful systems that execute mission-critical business workflows.
+          </p>
+          <div class="grid grid-cols-2 gap-4 text-xs font-mono text-slate-300">
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-pink-400"></i> Model Context Protocol (MCP)</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-pink-400"></i> Multi-Agent Swarms</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-pink-400"></i> Enterprise pgvector RAG</div>
+            <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-pink-400"></i> Telephony Voice AI Daemons</div>
+          </div>
+          <div class="pt-2">
+            <a href="ai-automation.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-pink-500/10 border border-pink-400/40 text-xs font-mono uppercase text-pink-400 hover:bg-pink-500/20 transition-all">
+              <span>Explore AI Agents &amp; MCP Engineering Specifications</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="tech-card p-6 border-pink-500/20 shadow-xl space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-white/5 text-xs font-mono text-slate-400">
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-pink-400 animate-pulse"></span> mcp-agent-swarm.ts</span>
+              <span class="text-pink-400">COORDINATOR ACTIVE</span>
+            </div>
+            <div class="bg-black/50 p-4 rounded-lg font-mono text-xs text-slate-300 space-y-1">
+              <div class="text-pink-400">// Enterprise Model Context Protocol Tool Binding</div>
+              <div class="text-cyan-400">import { McpServer } from "@modelcontextprotocol/sdk";</div>
+              <div class="text-slate-400">const server = new McpServer({ name: "varex-postgres-mcp", version: "1.0.0" });</div>
+              <div class="text-emerald-400">server.tool("queryVectorStore", { query: z.string() }, async ({ query }) =&gt; {</div>
+              <div class="text-slate-400 pl-4">return await pgvectorClient.semanticSearch(query, { threshold: 0.88 });</div>
+              <div class="text-emerald-400">});</div>
+              <div class="text-purple-400">// Multi-agent coordinator delegates verification to worker nodes</div>
+            </div>
+            <div class="text-xs text-slate-400">
+              Stateful tool execution, dynamic context injection, and automated validation swarms.
+            </div>
           </div>
         </div>
       </div>
@@ -618,6 +669,11 @@
               <td class="py-4 px-4 text-white font-sans font-semibold">Engineering SLA</td>
               <td class="py-4 px-4 text-slate-400">Unspecified best-effort</td>
               <td class="py-4 px-4 text-emerald-400 font-bold flex items-center gap-2"><i data-lucide="check" class="w-4 h-4"></i> 99.98% High Availability Target</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-4 text-white font-sans font-semibold">Agentic AI &amp; Tool Context</td>
+              <td class="py-4 px-4 text-slate-400">Generic wrappers &amp; hallucinating bots</td>
+              <td class="py-4 px-4 text-emerald-400 font-bold flex items-center gap-2"><i data-lucide="check" class="w-4 h-4"></i> Production MCP Servers &amp; Swarms</td>
             </tr>
           </tbody>
         </table>
