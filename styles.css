@@ -734,6 +734,126 @@ body, p, span, a, button, input, textarea, select {
   border-radius: 12px;
   padding: 16px;
   font-family: var(--font-mono);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+  transform-style: preserve-3d;
+}
+
+.system-gauge:hover {
+  transform: perspective(800px) translateZ(14px) translateY(-4px);
+  border-color: rgba(0, 212, 255, 0.6);
+  box-shadow: 0 15px 30px -10px rgba(0, 212, 255, 0.28);
+}
+
+/* ==========================================================================
+   FULL-SITE 3D SPATIAL ENGINE & INTERACTIVE VIEWPORT STYLES
+   ========================================================================== */
+
+/* Persistent Fixed Global 3D Cyber-Terrain & Starfield */
+#global-3d-bg {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  opacity: 0.9;
+}
+
+#global-3d-bg canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Interactive Grab Cursor for Draggable 3D Scenes */
+.canvas-3d-interactive {
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.canvas-3d-interactive:active {
+  cursor: grabbing;
+}
+
+/* Deeper 3D Card Layer Pop-out (Z-axis elevation inside preserve-3d cards) */
+.tech-card > * {
+  transform-style: preserve-3d;
+}
+
+.tech-card .w-12.h-12,
+.tech-card .w-10.h-10,
+.tech-card h3,
+.tech-card .tech-badge {
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tech-card:hover .w-12.h-12,
+.tech-card:hover .w-10.h-10 {
+  transform: translateZ(28px) scale(1.06);
+}
+
+.tech-card:hover h3 {
+  transform: translateZ(18px);
+}
+
+.tech-card:hover .tech-badge {
+  transform: translateZ(22px);
+}
+
+/* 3D Showcase Viewport Container */
+.showcase-3d-viewport {
+  position: relative;
+  width: 100%;
+  height: 460px;
+  border-radius: 1.5rem;
+  background: radial-gradient(circle at 50% 45%, rgba(0, 212, 255, 0.14) 0%, rgba(13, 20, 36, 0.92) 60%, rgba(6, 10, 18, 0.98) 100%);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.9), inset 0 0 50px rgba(0, 212, 255, 0.08);
+  overflow: hidden;
+  cursor: grab;
+}
+
+.showcase-3d-viewport:active {
+  cursor: grabbing;
+}
+
+@media (min-width: 1024px) {
+  .showcase-3d-viewport {
+    height: 540px;
+  }
+}
+
+.showcase-3d-tab {
+  padding: 0.75rem 1rem;
+  border-radius: 0.9rem;
+  background: rgba(13, 20, 36, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #94A3B8;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  text-align: left;
+  width: 100%;
+}
+
+.showcase-3d-tab:hover {
+  border-color: rgba(0, 212, 255, 0.4);
+  color: #FFFFFF;
+  transform: translateX(4px);
+}
+
+.showcase-3d-tab.active {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.16) 0%, rgba(139, 92, 246, 0.16) 100%);
+  border-color: rgba(0, 212, 255, 0.65);
+  color: #FFFFFF;
+  box-shadow: 0 10px 30px -10px rgba(0, 212, 255, 0.35);
+}
+
+/* Ensure header, main, and footer stack cleanly above global 3D background */
+header, main, footer, aside.telemetry-bar {
+  position: relative;
+}
+main, footer {
+  z-index: 2;
 }
 
 /* Accessibility: Respect Reduced Motion */
@@ -750,5 +870,8 @@ body, p, span, a, button, input, textarea, select {
   }
   .hero-scanline, .scanner-beam {
     display: none;
+  }
+  #global-3d-bg {
+    opacity: 0.35;
   }
 }

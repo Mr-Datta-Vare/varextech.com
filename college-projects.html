@@ -1099,23 +1099,12 @@
     </div>
   </footer>
 
+  <!-- Global VareX 3D & Interactive Motion Engine -->
+  <script src="script.js"></script>
+
   <!-- Inline Script for Interactive Project Filtering -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      // Initialize Lucide icons
-      if (window.lucide) {
-        lucide.createIcons();
-      }
-
-      // Mobile Menu Toggle
-      const mobileBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      if (mobileBtn && mobileMenu) {
-        mobileBtn.addEventListener('click', () => {
-          mobileMenu.classList.toggle('hidden');
-        });
-      }
-
       // Client-side Category Filter for College Projects
       const filterBtns = document.querySelectorAll('.project-filter-btn');
       const projectCards = document.querySelectorAll('.project-card');

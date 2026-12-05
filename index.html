@@ -364,41 +364,50 @@
     <!-- 1. FULL-SCREEN CINEMATIC HERO SECTION -->
     <section id="hero" class="relative min-h-[95vh] flex items-center justify-center overflow-hidden px-4 sm:px-6 lg:px-8 border-b border-white/5 pt-28 pb-16">
       
-      <!-- Interactive Three.js WebGL Canvas for 3D Sphere -->
-      <div id="hero-canvas-container" class="opacity-70"></div>
+      <!-- Interactive Three.js WebGL Canvas for 3D Neural Core (Drag 360° anywhere) -->
+      <div id="hero-canvas-container" class="opacity-95"></div>
       
       <!-- Scanning Light Beam Effect -->
       <div class="hero-scanline"></div>
 
-      <!-- Hero Content Overlay -->
-      <div class="relative z-10 max-w-5xl mx-auto text-center space-y-8">
+      <!-- Hero Content Overlay (pointer-events-none lets empty space pass drag directly to 3D scene) -->
+      <div class="relative z-10 max-w-5xl mx-auto text-center space-y-8 pointer-events-none">
         
-        <!-- Telemetry Badge -->
-        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-xs font-mono text-[#00D4FF] backdrop-blur-md">
-          <span class="w-2 h-2 rounded-full bg-[#00D4FF] pulsing-dot"></span>
-          <span>AUTONOMOUS SYSTEMS &bull; MISSION-CRITICAL CLOUD &bull; PUNE LABS</span>
+        <!-- Telemetry Badge & 3D Mode Controls -->
+        <div class="flex flex-wrap items-center justify-center gap-3 pointer-events-auto">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-xs font-mono text-[#00D4FF] backdrop-blur-md">
+            <span class="w-2 h-2 rounded-full bg-[#00D4FF] pulsing-dot"></span>
+            <span>AUTONOMOUS SYSTEMS &bull; MISSION-CRITICAL CLOUD &bull; PUNE LABS</span>
+          </div>
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#0D1424]/85 border border-white/10 text-[10px] font-mono text-slate-300 backdrop-blur-md">
+            <span class="text-[#00D4FF] font-bold px-1.5">3D CORE:</span>
+            <button id="hero-3d-preset-neural" type="button" class="px-2 py-0.5 rounded-full border border-cyan-400 bg-cyan-500/20 text-[#00D4FF] transition-colors">Neural</button>
+            <button id="hero-3d-preset-warp" type="button" class="px-2 py-0.5 rounded-full border border-white/10 hover:border-cyan-400/50 transition-colors">Warp</button>
+            <button id="hero-3d-reset" type="button" class="px-2 py-0.5 rounded-full border border-white/10 hover:border-cyan-400/50 transition-colors" title="Reset 3D Orbit">Reset</button>
+            <span class="hidden sm:inline text-slate-500 pl-1">&bull; Drag 360&deg;</span>
+          </div>
         </div>
 
         <!-- Headline -->
-        <h1 class="font-heading text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.12]">
+        <h1 class="font-heading text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.12] drop-shadow-[0_4px_24px_rgba(7,11,20,0.85)]">
           Architecting Autonomous Systems, <br>
           <span class="text-shimmer">High-Throughput Cloud &amp; Custom Software</span>
         </h1>
 
         <!-- Subheadline -->
-        <p class="max-w-3xl mx-auto text-base sm:text-lg text-[#AAB4C5] font-normal leading-relaxed">
+        <p class="max-w-3xl mx-auto text-base sm:text-lg text-[#AAB4C5] font-normal leading-relaxed drop-shadow-[0_2px_12px_rgba(7,11,20,0.9)]">
           VareX Tech Solutions is a Pune-based deep-tech software engineering laboratory. We build resilient distributed platforms, high-throughput telecom infrastructure, native Android architectures, and intelligent robotic automation for modern industry leaders.
         </p>
 
         <!-- CTA Buttons -->
-        <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-2 pointer-events-auto">
           <a href="get-a-quote.html" class="cyber-command-btn">
             <i data-lucide="terminal" class="w-4 h-4"></i>
             <span>Initialize Project Consultation</span>
           </a>
-          <a href="#ecosystem" class="cyber-command-btn-outline">
-            <i data-lucide="layers" class="w-4 h-4 text-[#00D4FF]"></i>
-            <span>Explore Proprietary Ecosystem</span>
+          <a href="#varex-3d-showcase" class="cyber-command-btn-outline">
+            <i data-lucide="box" class="w-4 h-4 text-[#00D4FF]"></i>
+            <span>Launch 3D Engineering Lab</span>
           </a>
         </div>
 
@@ -423,7 +432,7 @@
         </div>
 
         <!-- Live System Telemetry Feed Console (Interactive Unique Signature) -->
-        <div class="mt-8 max-w-3xl mx-auto code-container p-4 text-left font-mono text-xs">
+        <div class="mt-8 max-w-3xl mx-auto code-container p-4 text-left font-mono text-xs pointer-events-auto">
           <div class="flex items-center justify-between pb-2 mb-2 border-b border-white/10 text-slate-400 text-[11px]">
             <div class="flex items-center gap-2">
               <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
@@ -624,6 +633,108 @@
               <i data-lucide="external-link" class="w-3 h-3"></i>
             </a>
             <a href="projects/hotel-kalamjai.html" class="text-xs font-mono text-slate-400 hover:text-white">Case Study &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3B. INTERACTIVE 3D ENGINEERING LAB SHOWCASE -->
+    <section id="varex-3d-showcase" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-white/5">
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-4 reveal-on-scroll">
+        <span class="tech-badge">
+          <i data-lucide="box" class="w-3.5 h-3.5 text-[#00D4FF]"></i>
+          <span>Interactive 3D WebGL Lab</span>
+        </span>
+        <h2 class="font-heading text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          Explore Our Systems in <span class="text-shimmer">Real-Time 3D</span>
+        </h2>
+        <p class="text-slate-400 text-base">
+          Click and drag any 3D model 360&deg;, explode system layers, and zoom in to inspect our AI swarms, Kubernetes cloud clusters, IoT quadcopter hardware, and full-stack modules.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch reveal-on-scroll">
+        
+        <!-- Left Model Selector & Telemetry Info -->
+        <div class="lg:col-span-4 flex flex-col justify-between gap-6">
+          <div class="space-y-3">
+            <button type="button" class="showcase-3d-tab active" data-model="ai">
+              <div class="flex items-center justify-between">
+                <span class="font-heading font-bold text-sm text-white">01. Autonomous AI &amp; MCP Swarm</span>
+                <span class="text-[10px] font-mono text-pink-400">WEBGL 3D</span>
+              </div>
+              <div class="text-xs text-slate-400 mt-1">Coordinator core + 6 orbiting worker agents &amp; laser pipes</div>
+            </button>
+
+            <button type="button" class="showcase-3d-tab" data-model="cloud">
+              <div class="flex items-center justify-between">
+                <span class="font-heading font-bold text-sm text-white">02. Cloud Kubernetes Cluster</span>
+                <span class="text-[10px] font-mono text-purple-400">WEBGL 3D</span>
+              </div>
+              <div class="text-xs text-slate-400 mt-1">Stacked microservice blades + load balancer crystal</div>
+            </button>
+
+            <button type="button" class="showcase-3d-tab" data-model="drone">
+              <div class="flex items-center justify-between">
+                <span class="font-heading font-bold text-sm text-white">03. Quadcopter Drone &amp; ESP32 IoT</span>
+                <span class="text-[10px] font-mono text-amber-400">WEBGL 3D</span>
+              </div>
+              <div class="text-xs text-slate-400 mt-1">Spinning brushless rotors, controller PCB &amp; ultrasonic cone</div>
+            </button>
+
+            <button type="button" class="showcase-3d-tab" data-model="web">
+              <div class="flex items-center justify-between">
+                <span class="font-heading font-bold text-sm text-white">04. Full-Stack Spatial Cube</span>
+                <span class="text-[10px] font-mono text-[#00D4FF]">WEBGL 3D</span>
+              </div>
+              <div class="text-xs text-slate-400 mt-1">3x3x3 decoupled Next.js, API &amp; database matrix</div>
+            </button>
+          </div>
+
+          <div class="tech-card p-6 space-y-4 border-cyan-500/20">
+            <div class="text-[10px] font-mono uppercase tracking-widest text-[#00D4FF]">Active 3D Inspection</div>
+            <h3 id="showcase-3d-title" class="font-heading text-lg font-bold text-white">
+              Autonomous AI &amp; MCP Multi-Agent Swarm
+            </h3>
+            <p id="showcase-3d-desc" class="text-xs text-slate-400 leading-relaxed">
+              Interactive 3D view of a Coordinator node orchestrating specialized worker agents over Model Context Protocol (MCP) laser pipelines.
+            </p>
+            <a id="showcase-3d-cta" href="ai-automation.html" class="inline-flex items-center gap-2 text-xs font-mono text-[#00D4FF] font-semibold hover:gap-3 transition-all">
+              <span>Explore Agentic AI Architecture</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Interactive 3D Viewport -->
+        <div class="lg:col-span-8">
+          <div class="showcase-3d-viewport">
+            <div id="varex-3d-showcase-canvas" class="w-full h-full"></div>
+
+            <!-- Top Overlay HUD -->
+            <div class="absolute top-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+              <div class="telemetry-pill pointer-events-auto">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>THREE.JS WEBGL &bull; DRAG 360&deg; TO ROTATE</span>
+              </div>
+              <div class="flex items-center gap-2 pointer-events-auto font-mono text-[11px]">
+                <button id="btn-3d-explode" type="button" class="px-3 py-1.5 rounded-lg bg-[#070B14]/85 border border-white/15 text-slate-300 hover:border-cyan-400 transition-colors">
+                  Explode Layers
+                </button>
+                <button id="btn-3d-orbit" type="button" class="px-3 py-1.5 rounded-lg bg-cyan-500/20 border border-cyan-400 text-[#00D4FF] transition-colors">
+                  Auto-Orbit
+                </button>
+                <button id="btn-3d-zoom-in" type="button" class="w-8 h-8 rounded-lg bg-[#070B14]/85 border border-white/15 text-slate-300 hover:border-cyan-400 flex items-center justify-center" title="Zoom In">+</button>
+                <button id="btn-3d-zoom-out" type="button" class="w-8 h-8 rounded-lg bg-[#070B14]/85 border border-white/15 text-slate-300 hover:border-cyan-400 flex items-center justify-center" title="Zoom Out">&minus;</button>
+              </div>
+            </div>
+
+            <!-- Bottom Hint -->
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-[10px] font-mono text-slate-400 pointer-events-none">
+              <span>ENGINE: VAREX-SPATIAL-3D v2.0</span>
+              <span class="hidden sm:inline">TOUCH &amp; MOUSE ORBIT ENABLED</span>
+            </div>
           </div>
         </div>
 
